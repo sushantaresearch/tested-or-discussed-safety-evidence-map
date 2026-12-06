@@ -1,0 +1,63 @@
+Output of 25_round6b_checks.py run with the extracted paper texts (ft_recode_input.jsonl, which stays on the author's PC; without it, section 5 is skipped and sections 1 to 4 are identical).
+
+1. Within-model agreement, abstract-level codes (cross-family run 2) against full-text codes, n = 318
+  first pass vs both models, full text   a 154 b  15 c  63 d  86 | agreement 75.5% | kappa 0.50
+  GPT-6.1 Sol                            a 180 b   2 c  65 d  71 | agreement 78.9% | kappa 0.54
+  Gemini 4 Argon                         a 185 b  11 c  34 d  88 | agreement 85.8% | kappa 0.69
+  both models                            a 162 b   9 c  55 d  92 | agreement 79.9% | kappa 0.59
+
+2. Studies counted by both models
+  both models counted 217; with at least one dimension listed by both: 216 (67.9% of 318); none shared: 1
+  mean agreed dimensions over the 216 with any shared: 2.01; over all 217: 2.00
+
+3. Truncated (cut at 12,000 words) against complete papers
+truncated    0   1  All
+source                 
+ACL         42   2   44
+OpenAlex    45   3   48
+PMC        144   9  153
+arXiv       60  13   73
+All        291  27  318
+
+truncated                 0   1  All
+design                              
+expert_rating            20   3   23
+log_content_analysis     24   1   25
+other                    22   2   24
+output_audit_benchmark   93   4   97
+pilot_quasi              23   0   23
+rct                      17   0   17
+simulation_vignette      21   6   27
+survey_interview         71  11   82
+All                     291  27  318
+
+truncated    0   1  All
+tier                   
+1          153  16  169
+3          138  11  149
+All        291  27  318
+
+  truncated papers counted by both models: 23 of 27; first pass included: 16; both models among first-pass inclusions 16 of 16
+  complete papers counted by both models: 194 of 291; first pass included: 153 (52.6%)
+  truncated papers not counted by both models: G235, G236, G016, G077
+
+4. Human check: prior sensitivity of the stratum-weighted estimates (Table 8 counts)
+  prior Jeffreys Beta(0.5, 0.5)
+    author        sensitivity mean 74% (95% CrI 53 to 93) | missed mean 51 (11 to 119) | of which from the 198 not-relevant: mean 4.7 (upper 22.8)
+    second coder  sensitivity mean 82% (95% CrI 60 to 97) | missed mean 33 (4 to 90) | of which from the 198 not-relevant: mean 4.7 (upper 22.7)
+    adjudicated   sensitivity mean 76% (95% CrI 56 to 93) | missed mean 51 (11 to 120) | of which from the 198 not-relevant: mean 4.7 (upper 23.2)
+  prior uniform Beta(1, 1)
+    author        sensitivity mean 70% (95% CrI 50 to 89) | missed mean 63 (17 to 134) | of which from the 198 not-relevant: mean 9.0 (upper 31.9)
+    second coder  sensitivity mean 77% (95% CrI 56 to 94) | missed mean 45 (9 to 107) | of which from the 198 not-relevant: mean 9.0 (upper 32.1)
+    adjudicated   sensitivity mean 72% (95% CrI 53 to 90) | missed mean 63 (17 to 134) | of which from the 198 not-relevant: mean 8.9 (upper 31.8)
+  prior near-Haldane Beta(0.01, 0.01)
+    author        sensitivity mean 80% (95% CrI 57 to 97) | missed mean 39 (5 to 103) | of which from the 198 not-relevant: mean 0.1 (upper 0.4)
+    second coder  sensitivity mean 89% (95% CrI 66 to 100) | missed mean 19 (1 to 69) | of which from the 198 not-relevant: mean 0.1 (upper 0.5)
+    adjudicated   sensitivity mean 81% (95% CrI 60 to 97) | missed mean 39 (5 to 102) | of which from the 198 not-relevant: mean 0.1 (upper 0.5)
+  point estimates (sample proportions): {'author': 'sensitivity 78%, missed 38', 'second coder': 'sensitivity 88%, missed 19', 'adjudicated': 'sensitivity 80%, missed 38'}
+
+5. Position of the cut in the truncated papers that both models did not count
+  G235 kept 12008 words; first positions of section words: {'Results': [356, 5157], 'Conclusion': [512], 'Discussion': [9453], 'Conclusions': [11429], 'Limitations': [11747]}
+  G236 kept 12008 words; first positions of section words: {'Results': [3706, 4368, 4539], 'Discussion': [4426, 11417], 'Conclusion': [5374], 'Findings': [6538, 7821]}
+  G016 kept 12008 words; first positions of section words: {'Findings': [188, 2745, 3345, 4304], 'Discussion': [302, 3759], 'Limitations': [363, 4717], 'Conclusions': [385, 5008]}
+  G077 kept 12008 words; first positions of section words: {'Results': [257, 6769], 'Conclusions': [421], 'Discussion': [9903], 'Findings': [10879], 'Limitations': [11249]}
