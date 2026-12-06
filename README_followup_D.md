@@ -25,7 +25,7 @@
 
 **Reproduce.**
 - `python 22_analyse_recode.py` in this folder rewrites `ft_recode_results.txt`, `ft_recode_merged.csv` and `ft_recode_disagreements.csv` from the model answers. It uses the standard library only. On 6 December 2026 a run from a clean copy gave the same three files, apart from line endings: the stored files were written on Windows.
-- `python 23_posthoc_fulltext_models.py <path to data/coded_records_all.csv>` rewrites `output_23_posthoc_fulltext_models.txt`. The CSV is in `safety_evidence_map_zenodo_v1.6.zip`, and the script needs pandas and statsmodels. A clean run gave an identical file.
+- `python 23_posthoc_fulltext_models.py <path to data/coded_records_all.csv>` rewrites `output_23_posthoc_fulltext_models.txt`. The CSV is in `safety_evidence_map_zenodo_v1.6.zip` in the main Zenodo deposit (https://doi.org/10.5281/zenodo.24887966), and the script needs pandas and statsmodels. A clean run gave an identical file.
 - `python selftest_recode.py` tests the three scripts offline with a mocked API and synthetic PDFs. It needs reportlab and pypdf.
 - Running `21_run_recode.py` again needs the PDFs and an OpenRouter key, read from the environment and never written to a file. A new run will not reproduce the answers exactly.
 
