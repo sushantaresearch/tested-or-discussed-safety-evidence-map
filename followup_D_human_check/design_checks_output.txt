@@ -1,0 +1,22 @@
+adjudicated H: {'Yes': 52, 'No': 5, 'Unclear': 3}
+frame privacy: 68 pairs {'user_reported_concern_or_experience': 55, 'system_test': 12, 'not_a_measurement': 1}
+frame dependency: 62 pairs {'user_reported_concern_or_experience': 31, 'user_outcome_measured': 19, 'system_test': 12}
+frame S3: 40 newly counted studies (of 63) with another dimension listed by both models
+frame S4: 12 studies with oversight listed by GPT-6.1 Sol (census)
+frame S5: 76 study-dimension pairs listed by one model only, in studies both counted
+strata disjoint: every item is a distinct study-dimension pair, sampled once
+  privacy system_test: 6/6 sampled confirmed; frame 12
+  privacy user_reported_concern_or_experience: 8/9 sampled confirmed; frame 55
+  privacy not_a_measurement: 1/1 sampled confirmed; frame 1
+frame-weighted confirmation privacy: 91.0%
+  dependency system_test: 4/4 sampled confirmed; frame 12
+  dependency user_outcome_measured: 4/4 sampled confirmed; frame 19
+  dependency user_reported_concern_or_experience: 3/4 sampled confirmed; frame 31
+frame-weighted confirmation dependency: 87.5%
+studies 54; items per study {1: 48, 2: 6}
+52/60 study-level bootstrap 95% interval: 78 to 95 (Wilson 76 to 93)
+coder H counts A {'Yes': 51, 'Unclear': 3, 'No': 6} B {'Yes': 51, 'No': 5, 'Unclear': 4}
+kappa H: Yes vs No/Unclear 0.74; three categories 0.75
+kappa H (binary) bootstrap 95% interval 0.42 to 0.94
+kind of measurement, items both coders said Yes: n=49, agreement 84%, kappa 0.76; differences by dimension {'oversight': 8}
+privacy passages sorted as system tests: 4 of 6 judged system tests; x 12 = 8.0 studies (Wilson 3.6 to 10.8)
