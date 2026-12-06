@@ -1,0 +1,1 @@
+Version 1.8 corrects the size of the union frame of the PubMed and OpenAlex hits from 14,792 to 14,681 records: 111 corpus studies without a coded record id had entered the union twice (see README_union_correction.md). No percentage or count other than the frame size changes. The files of versions 1.5 to 1.7 are unchanged.

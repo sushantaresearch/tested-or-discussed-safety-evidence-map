@@ -1,0 +1,4 @@
+Year shape (n=317)
+AIC: straight-line year 400.8; year in 3 groups 397.7 (difference 3.2; lower is better; the models are not nested)
+Nested test: straight-line year + 2026 indicator vs straight-line year: LR chi2 = 4.61, 1 df, p = 0.032
+In that model: per-year OR 1.09 (0.75 to 1.57), 2026 indicator OR 2.29 (1.08 to 4.88)

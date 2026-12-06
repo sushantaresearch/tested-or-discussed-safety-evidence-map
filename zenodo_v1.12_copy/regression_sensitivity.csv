@@ -1,0 +1,82 @@
+model,n,term,OR,lo,hi,p,p_holm
+M0 primary (replication),317,Intercept,0.23028,0.04598,1.15343,0.074046,
+M0 primary (replication),317,sysg: ref=llm)[T.non-llm],0.63129,0.3508,1.13605,0.124919,0.874432
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.expert_rating],3.5193,0.93303,13.27451,0.063223,0.632226
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.log_content_analysis],0.36567,0.13334,1.00281,0.050641,0.607691
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.other],0.27154,0.09501,0.77602,0.014963,0.194519
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.pilot_quasi],0.34758,0.11846,1.01987,0.054336,0.607691
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.rct],0.86236,0.26011,2.85898,0.808657,1.0
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.simulation_vignette],2.66474,0.80833,8.78453,0.107321,0.858566
+M0 primary (replication),317,dsg: ref=output_audit_benchmark)[T.survey_interview],0.24498,0.11021,0.54457,0.000558,0.008372
+M0 primary (replication),317,settg: ref=general)[T.clinical],1.05254,0.54225,2.04306,0.879719,1.0
+M0 primary (replication),317,settg: ref=general)[T.unspecified],0.84076,0.3558,1.98675,0.692615,1.0
+M0 primary (replication),317,settg: ref=general)[T.youth_student],1.49997,0.70804,3.17766,0.289805,1.0
+M0 primary (replication),317,source: ref=PMC)[T.ACL],1.2782,0.52781,3.09544,0.586502,1.0
+M0 primary (replication),317,source: ref=PMC)[T.OpenAlex],1.37803,0.6315,3.0071,0.420585,1.0
+M0 primary (replication),317,source: ref=PMC)[T.arXiv],1.84217,0.89869,3.77615,0.095262,0.857356
+M0 primary (replication),317,yr,1.46585,1.11119,1.93369,0.00681,0.09534
+M1 excluding 2026,168,Intercept,0.52777,0.06665,4.17899,0.544933,
+M1 excluding 2026,168,sysg: ref=llm)[T.non-llm],0.93293,0.41042,2.12067,0.86839,1.0
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.expert_rating],3.95197,0.75373,20.72091,0.104047,1.0
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.log_content_analysis],0.15402,0.03589,0.66097,0.011833,0.165665
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.other],0.13536,0.02493,0.73483,0.020507,0.266592
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.pilot_quasi],1.01356,0.26482,3.8793,0.98431,1.0
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.rct],0.35743,0.07241,1.76432,0.206597,1.0
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.simulation_vignette],2.97733,0.51796,17.1141,0.221439,1.0
+M1 excluding 2026,168,dsg: ref=output_audit_benchmark)[T.survey_interview],0.17921,0.05886,0.54558,0.002473,0.037094
+M1 excluding 2026,168,settg: ref=general)[T.clinical],0.99665,0.39849,2.49272,0.99428,1.0
+M1 excluding 2026,168,settg: ref=general)[T.unspecified],0.85521,0.26537,2.75609,0.793345,1.0
+M1 excluding 2026,168,settg: ref=general)[T.youth_student],1.1659,0.37034,3.67048,0.793067,1.0
+M1 excluding 2026,168,source: ref=PMC)[T.ACL],1.38846,0.39807,4.84292,0.606639,1.0
+M1 excluding 2026,168,source: ref=PMC)[T.OpenAlex],1.96293,0.63596,6.05871,0.240852,1.0
+M1 excluding 2026,168,source: ref=PMC)[T.arXiv],1.64859,0.6335,4.29017,0.305608,1.0
+M1 excluding 2026,168,yr,1.16974,0.78236,1.74892,0.444891,1.0
+M2 year as categories,317,Intercept,0.87014,0.33486,2.26106,0.775255,
+M2 year as categories,317,yearg: ref=<=2024)[T.2025],1.38679,0.66181,2.90596,0.386305,1.0
+M2 year as categories,317,yearg: ref=<=2024)[T.2026],3.26519,1.53319,6.9538,0.002155,0.032332
+M2 year as categories,317,sysg: ref=llm)[T.non-llm],0.64357,0.35862,1.15496,0.139644,1.0
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.expert_rating],3.84751,1.00795,14.68658,0.048661,0.632591
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.log_content_analysis],0.3714,0.13493,1.02232,0.055207,0.662487
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.other],0.2804,0.09686,0.8118,0.019058,0.266806
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.pilot_quasi],0.35224,0.11866,1.04562,0.060162,0.662487
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.rct],0.86795,0.26089,2.88761,0.817382,1.0
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.simulation_vignette],2.77164,0.82829,9.27447,0.098074,0.88267
+M2 year as categories,317,dsg: ref=output_audit_benchmark)[T.survey_interview],0.24577,0.10994,0.54942,0.000628,0.010053
+M2 year as categories,317,settg: ref=general)[T.clinical],1.00027,0.51208,1.95387,0.999378,1.0
+M2 year as categories,317,settg: ref=general)[T.unspecified],0.80328,0.3366,1.91699,0.621594,1.0
+M2 year as categories,317,settg: ref=general)[T.youth_student],1.39192,0.65099,2.97614,0.393741,1.0
+M2 year as categories,317,source: ref=PMC)[T.ACL],1.2449,0.50874,3.04631,0.631386,1.0
+M2 year as categories,317,source: ref=PMC)[T.OpenAlex],1.35964,0.615,3.00585,0.447863,1.0
+M2 year as categories,317,source: ref=PMC)[T.arXiv],1.89839,0.91493,3.93899,0.085212,0.852116
+M3 Firth penalised (all years),317,Intercept,0.25571,0.05224,1.25171,0.092387,
+M3 Firth penalised (all years),317,sysg: ref=llm)[T.non-llm],0.64589,0.36062,1.15682,0.141539,1.0
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.expert_rating],3.05286,0.86395,10.78754,0.083106,0.831064
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.log_content_analysis],0.38513,0.1415,1.04825,0.061795,0.741534
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.other],0.29197,0.10311,0.82674,0.020434,0.265647
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.pilot_quasi],0.36811,0.12668,1.06964,0.066313,0.741534
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.rct],0.86338,0.26248,2.83999,0.808929,1.0
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.simulation_vignette],2.41423,0.76529,7.61607,0.132673,1.0
+M3 Firth penalised (all years),317,dsg: ref=output_audit_benchmark)[T.survey_interview],0.26061,0.11816,0.57477,0.000861,0.012919
+M3 Firth penalised (all years),317,settg: ref=general)[T.clinical],1.0566,0.54894,2.03374,0.869104,1.0
+M3 Firth penalised (all years),317,settg: ref=general)[T.unspecified],0.84821,0.36284,1.9829,0.703971,1.0
+M3 Firth penalised (all years),317,settg: ref=general)[T.youth_student],1.46927,0.69838,3.09107,0.310604,1.0
+M3 Firth penalised (all years),317,source: ref=PMC)[T.ACL],1.26267,0.52736,3.02325,0.600584,1.0
+M3 Firth penalised (all years),317,source: ref=PMC)[T.OpenAlex],1.36056,0.62755,2.94977,0.43547,1.0
+M3 Firth penalised (all years),317,source: ref=PMC)[T.arXiv],1.78521,0.87841,3.62811,0.109222,0.982994
+M3 Firth penalised (all years),317,yr,1.43031,1.08935,1.878,0.009995,0.139933
+"M4 Firth penalised, excluding 2026",168,Intercept,0.58265,0.07749,4.3808,0.599722,
+"M4 Firth penalised, excluding 2026",168,sysg: ref=llm)[T.non-llm],0.93682,0.42057,2.08676,0.873106,1.0
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.expert_rating],3.18039,0.67221,15.04713,0.144535,1.0
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.log_content_analysis],0.19021,0.04714,0.76745,0.019706,0.275885
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.other],0.1792,0.03668,0.87546,0.033641,0.437335
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.pilot_quasi],1.00311,0.2646,3.80282,0.996358,1.0
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.rct],0.40261,0.0851,1.90471,0.251218,1.0
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.simulation_vignette],2.48048,0.46515,13.22755,0.28744,1.0
+"M4 Firth penalised, excluding 2026",168,dsg: ref=output_audit_benchmark)[T.survey_interview],0.2065,0.06958,0.61288,0.004482,0.067231
+"M4 Firth penalised, excluding 2026",168,settg: ref=general)[T.clinical],1.00958,0.41301,2.46789,0.983318,1.0
+"M4 Firth penalised, excluding 2026",168,settg: ref=general)[T.unspecified],0.87115,0.27432,2.76652,0.815007,1.0
+"M4 Firth penalised, excluding 2026",168,settg: ref=general)[T.youth_student],1.16091,0.38049,3.54204,0.793199,1.0
+"M4 Firth penalised, excluding 2026",168,source: ref=PMC)[T.ACL],1.34833,0.39839,4.56336,0.630899,1.0
+"M4 Firth penalised, excluding 2026",168,source: ref=PMC)[T.OpenAlex],1.8524,0.6176,5.55602,0.271307,1.0
+"M4 Firth penalised, excluding 2026",168,source: ref=PMC)[T.arXiv],1.57039,0.61751,3.99367,0.343273,1.0
+"M4 Firth penalised, excluding 2026",168,yr,1.1419,0.77236,1.68825,0.505935,1.0

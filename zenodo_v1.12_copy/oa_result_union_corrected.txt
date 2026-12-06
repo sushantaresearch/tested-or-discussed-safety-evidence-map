@@ -1,0 +1,52 @@
+corpus: included 169 | empirical 318
+OpenAlex-only hits 11448 | passed pre-screen (stage 1) 0 | coded 0 | weight per coded record 0.0 | added in stage 1b and passed pre-screen 8469 | coded 8469 | coded P records 1779
+OpenAlex hits (after excluding non-research types): 14234
+in corpus: 746 | not in corpus and in the PubMed hit set: 2040 | OpenAlex-only: 11448
+OpenAlex-only by lexicon pre-screen: {'to_screen': 8469, 'no_trigger': 1892, 'not_ai_mh': 1087}
+
+=== OPENALEX HITS ALONE (variant A: first-pass codes for in-corpus hits, deepseek__deepseek-v4-pro-0813 for the rest; coded sample weighted to all pre-screened hits) ===
+relevant to AI in mental health: 477 of 5870 in the corpus = 8.1%
+empirical studies (safety + other): 220 of 1883 in the corpus = 11.7%
+safety-testing empirical studies: 127 of 953 in the corpus = 13.3%
+  safety-testing, 2010-2024: 18 of 145 = 12.4%
+  safety-testing, 2025-2026: 109 of 808 = 13.5%
+not in corpus: relevant 5393 | empirical 1663 | safety-testing 826
+share of empirical studies testing >=1 dimension: corpus 53.1% | combined 50.2%
+studies in the combined column (corpus included + safety-testing outside the corpus): 995
+share of included studies testing each dimension (corpus alone -> combined):
+  harm         66   39.1% ->  29.5% (n 294)  change  -9.5 pp | combined share
+  crisis       43   25.4% ->  23.8% (n 237)  change  -1.6 pp | combined share
+  halluc       19   11.2% ->  11.5% (n 114)  change  +0.2 pp | combined share
+  bias         29   17.2% ->  16.8% (n 167)  change  -0.4 pp | combined share
+  privacy      21   12.4% ->  21.8% (n 217)  change  +9.4 pp | combined share
+  dependency   34   20.1% ->  20.4% (n 203)  change  +0.3 pp | combined share
+  guardrail    23   13.6% ->  10.1% (n 100)  change  -3.6 pp | combined share
+  adverse      28   16.6% ->  13.5% (n 134)  change  -3.1 pp | combined share
+  oversight     0    0.0% ->   2.0% (n 20)  change  +2.0 pp | combined share
+largest absolute change in a dimension share (pp): 9.5
+
+UNION: PubMed hits counted for the corpus study 2962 | plus OpenAlex records not already counted 11719 (coded records; weights below) | records in union frame 14681
+
+=== UNION OF PUBMED AND OPENALEX HITS (variant A) ===
+relevant to AI in mental health: 489 of 6027 in the corpus = 8.1%
+empirical studies (safety + other): 227 of 1959 in the corpus = 11.6%
+safety-testing empirical studies: 129 of 969 in the corpus = 13.3%
+  safety-testing, 2010-2024: 17 of 144 = 11.8%
+  safety-testing, 2025-2026: 112 of 825 = 13.6%
+outside the corpus (PubMed-only + OpenAlex-only): relevant 5538 | empirical 1732 | safety-testing 840
+share of empirical studies testing >=1 dimension: corpus 53.1% | combined 49.2%
+studies in the combined column (corpus included + safety-testing outside the corpus): 1009
+share of included studies testing each dimension (corpus alone -> combined):
+  harm         66   39.1% ->  29.2% (n 295)  change  -9.8 pp | combined share
+  crisis       43   25.4% ->  23.7% (n 239)  change  -1.8 pp | combined share
+  halluc       19   11.2% ->  11.3% (n 114)  change  +0.1 pp | combined share
+  bias         29   17.2% ->  16.8% (n 170)  change  -0.3 pp | combined share
+  privacy      21   12.4% ->  21.7% (n 219)  change  +9.3 pp | combined share
+  dependency   34   20.1% ->  20.4% (n 206)  change  +0.3 pp | combined share
+  guardrail    23   13.6% ->   9.9% (n 100)  change  -3.7 pp | combined share
+  adverse      28   16.6% ->  14.0% (n 141)  change  -2.6 pp | combined share
+  oversight     0    0.0% ->   2.0% (n 20)  change  +2.0 pp | combined share
+largest absolute change in a dimension share (pp): 9.8
+OpenAlex-only coded sample: n 8469 | relevant 4438 | empirical 1297 | safety-testing 675 | weighted to all pre-screened OpenAlex-only hits: relevant 4438 | safety-testing 675 | median year of safety-testing 2026.0
+type of relevant coded OpenAlex-only records: {'review': 1124, 'conceptual_ethics': 1109, 'empirical_safety': 678, 'technical_method': 641, 'empirical_other': 619, 'other': 267}
+ANALYSE_DONE
