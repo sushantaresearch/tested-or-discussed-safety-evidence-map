@@ -11,6 +11,7 @@ Public repository for the scoping review "Tested or Discussed? Safety Testing of
 ## Identifiers
 - **Zenodo (DOI, all versions):** https://doi.org/10.5281/zenodo.23937004. This DOI always opens the newest Zenodo version. Version 1.12 is https://doi.org/10.5281/zenodo.24887966. The newer files in this repository are planned to be added there as the next version.
 - **Retrospective registration:** Open Science Framework, https://doi.org/10.17605/OSF.IO/5HWT7 (5 December 2026). The registration fixed follow-up checks A to C; follow-up D is post hoc.
+- **Harvard Dataverse (DOI):** https://doi.org/10.7910/DVN/ESISY8 holds the same files as this repository.
 - **This repository** (no DOI): https://github.com/sushantaresearch/tested-or-discussed-safety-evidence-map
 - **To cite the data:** Paul S. Safety evidence map of AI for mental health: coded dataset, codebook and scripts. Zenodo. 2026. https://doi.org/10.5281/zenodo.23937004 (version 1.12: https://doi.org/10.5281/zenodo.24887966).
 
