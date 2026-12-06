@@ -1,0 +1,11 @@
+empirical studies with a year: 317; earliest year 2020; studies before 2020: 0
+workplace setting: 5 of 317 (merged into 'unspecified' in the models); 1 among the 169 included
+
+Reduced model (year, survey or interview, not-LLM system), first-pass covariates, n = 317
+  first pass, abstracts                                testing 169 | smaller class 148 (49.3 per coefficient) | per year 1.38 (1.08-1.77) | survey or interview 0.37 (0.21-0.64) | not-LLM 0.44 (0.26-0.74)
+  both models, full text                               testing 217 | smaller class 100 (33.3 per coefficient) | per year 1.25 (0.99-1.58) | survey or interview 1.83 (1.00-3.35) | not-LLM 0.59 (0.35-1.01)
+  GPT-6.1 Sol, full text                               testing 245 | smaller class  72 (24.0 per coefficient) | per year 1.17 (0.91-1.49) | survey or interview 2.17 (1.07-4.39) | not-LLM 0.54 (0.30-0.97)
+  Gemini 4 Argon, full text                            testing 219 | smaller class  98 (32.7 per coefficient) | per year 1.19 (0.94-1.51) | survey or interview 1.81 (0.99-3.32) | not-LLM 0.54 (0.32-0.93)
+  both models, full text, without concern-only findings testing 192 | smaller class 125 (41.7 per coefficient) | per year 1.20 (0.95-1.51) | survey or interview 0.77 (0.45-1.31) | not-LLM 0.53 (0.32-0.88)
+
+Full Table 3 model, both models without concern-only findings: survey or interview 0.53 (0.25-1.13); per year 1.18 (0.92-1.51)

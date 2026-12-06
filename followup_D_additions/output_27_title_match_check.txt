@@ -1,0 +1,6 @@
+ACL       studies  44 | mean share of title words in first 400 words 0.998 | minimum 0.90 | all 1.0: False
+OpenAlex  studies  48 | mean share of title words in first 400 words 1.000 | minimum 1.00 | all 1.0: True
+PMC       studies 153 | mean share of title words in first 400 words 0.990 | minimum 0.43 | all 1.0: False
+arXiv     studies  73 | mean share of title words in first 400 words 0.997 | minimum 0.89 | all 1.0: False
+under 0.6 in the first 400 words (then share in the first 1,500 words):
+   ('G076', 'PMC', 0.43, 1.0, 'The use of artificial intelligence in psychotherapy development of intelligent therapeutic systems')
