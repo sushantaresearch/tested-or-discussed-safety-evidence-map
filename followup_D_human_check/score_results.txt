@@ -1,0 +1,30 @@
+Blinded human check of the full-text recode: 60 items
+items without an answer in column H: A 0, B 0 ()
+answers in H: coder A {'Yes': 51, 'Unclear': 3, 'No': 6} | coder B {'Yes': 51, 'No': 5, 'Unclear': 4}
+
+1. Share of items confirmed (column H = Yes), Wilson 95% CI
+  S1 privacy (both models)                       coder A 15/16 (94%, 72-99) | coder B 15/16 (94%, 72-99) | both coders 15/16 (94%, 72-99) | adjudicated 15/16 (94%, 72-99)
+    S1 reader: system test                       coder A 6/6 (100%, 61-100) | coder B 6/6 (100%, 61-100) | both coders 6/6 (100%, 61-100) | adjudicated 6/6 (100%, 61-100)
+    S1 reader: reported concern                  coder A 8/9 (89%, 57-98) | coder B 8/9 (89%, 57-98) | both coders 8/9 (89%, 57-98) | adjudicated 8/9 (89%, 57-98)
+  S2 dependency (both models)                    coder A 12/12 (100%, 76-100) | coder B 11/12 (92%, 65-99) | both coders 11/12 (92%, 65-99) | adjudicated 11/12 (92%, 65-99)
+  S3 dimension of a newly counted study          coder A 12/14 (86%, 60-96) | coder B 12/14 (86%, 60-96) | both coders 11/14 (79%, 52-92) | adjudicated 13/14 (93%, 69-99)
+  S4 oversight, both models                      coder A 7/7 (100%, 65-100) | coder B 7/7 (100%, 65-100) | both coders 7/7 (100%, 65-100) | adjudicated 7/7 (100%, 65-100)
+  S4 oversight, GPT-6.1 Sol only                 coder A 1/5 (20%, 4-62) | coder B 1/5 (20%, 4-62) | both coders 1/5 (20%, 4-62) | adjudicated 1/5 (20%, 4-62)
+  S5 dimension listed by one model only          coder A 4/6 (67%, 30-90) | coder B 5/6 (83%, 44-97) | both coders 4/6 (67%, 30-90) | adjudicated 5/6 (83%, 44-97)
+  All items listed by both models (S1-S3, S4 both) coder A 46/49 (94%, 83-98) | coder B 45/49 (92%, 81-97) | both coders 44/49 (90%, 78-96) | adjudicated 46/49 (94%, 83-98)
+  All 60 items                                   coder A 51/60 (85%, 74-92) | coder B 51/60 (85%, 74-92) | both coders 49/60 (82%, 70-89) | adjudicated 52/60 (87%, 76-93)
+
+   sensitivity: items marked Unclear by a coder left out
+  coder A    51/57 confirmed (89%)
+  coder B    51/56 confirmed (91%)
+
+2. Agreement between the coders on H (Yes against not Yes)
+  93% agreement, kappa 0.74 (n=60)
+
+3. Kind of measurement against the LLM reader's category (S1 and S2)
+  coder A      82% agreement, kappa 0.71 (n=28) | human: {'Reported concerns or experiences': 16, 'System test': 7, 'User outcome measured': 4, 'NOT MEASURED': 1}
+  coder B      79% agreement, kappa 0.66 (n=28) | human: {'NOT MEASURED': 2, 'System test': 7, 'Reported concerns or experiences': 15, 'User outcome measured': 4}
+  adjudicated  79% agreement, kappa 0.66 (n=28) | human: {'NOT MEASURED': 2, 'System test': 7, 'Reported concerns or experiences': 15, 'User outcome measured': 4}
+  reader: {'Reported concerns or experiences': 13, 'System test': 10, 'User outcome measured': 4, 'NOT MEASURED': 1}
+
+items for adjudication (coders differ): 12 -> adjudication_list.csv (no model codes)
