@@ -1,0 +1,7 @@
+confirmed (adjudicated H = Yes): 52 of 60
+item_key columns: ['item', 'qid', 'dim', 'stratum', 'gpt', 'gemini', 'both_study', 'first_pass_tested', 'first_pass_has_dim', 'reader_category', 'file', 'title', 'year']
+studies 54, items 60, kappa 0.739
+kappa H (binary) study-level bootstrap 95% interval 0.42 to 0.94 (5000 usable resamples)
+cells: {('S3', ''): '13/14', ('S4', ''): '8/12', ('S5', ''): '5/6', ('dependency', 'system_test'): '4/4', ('dependency', 'user_outcome_measured'): '4/4', ('dependency', 'user_reported_concern_or_experience'): '3/4', ('privacy', 'not_a_measurement'): '1/1', ('privacy', 'system_test'): '6/6', ('privacy', 'user_reported_concern_or_experience'): '8/9'}
+all strata: unweighted 52/60 = 86.7%; frame-weighted 87.1% (stratified bootstrap 95% interval 74.7 to 97.3)
+without oversight: unweighted 44/48 = 91.7%; frame-weighted 88.1% (stratified bootstrap 95% interval 74.6 to 98.8)
