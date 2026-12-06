@@ -1,0 +1,12 @@
+Version 1.13 (7 December 2026)
+
+Adds four archives; every file of version 1.12 is kept unchanged.
+- corrected_rerun_2026-12-07.zip: the corrected data (the study protocol R0122 recoded as "other"; R0058, the preprint copy of R0172,
+  removed) with the script that builds it from the as-coded data, and the outputs of every estimation analysis rerun on it, plus the
+  checks of 7 December 2026. 167 of 316 empirical studies tested a safety dimension (169 of 318 as coded). See README_corrected_rerun.md.
+- followup_D_fulltext_recode_318.zip: the post hoc full-text recode of the 318 empirical studies as coded (6 December 2026), until now
+  on Harvard Dataverse and GitHub only.
+- followup_D_additions.zip: scripts 24 to 28 with their outputs (checks of the recode added after critiques of the draft).
+- followup_D_human_check.zip: forms, item key, scoring and design scripts and results of the post hoc human check of 60 quoted
+  findings of the recode, with design_checks_r11.py (7 December 2026).
+Agreement and validation statistics keep the codes as assigned; estimation analyses use the corrected data.
