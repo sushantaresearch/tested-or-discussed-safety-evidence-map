@@ -1,0 +1,45 @@
+1. Within-model comparison on the same 318 empirical studies (abstract = cross-family run 2; full text = post hoc recode)
+   a = yes/yes, b = abstract yes / full text no, c = abstract no / full text yes, d = no/no
+  first pass (Claude) vs both models, full text    abstract 169 (53.1%) -> full text 217 (68.2%) | a 154 b 15 c 63 d 86 | exact McNemar P=3.7e-08 | difference +15.1 pp (95% CI +9.8 to +20.2)
+  GPT-6.1 Sol: abstract vs full text               abstract 182 (57.2%) -> full text 245 (77.0%) | a 180 b 2 c 65 d 71 | exact McNemar P=3.1e-17 | difference +19.8 pp (95% CI +15.2 to +24.3)
+  Gemini 4 Argon: abstract vs full text            abstract 196 (61.6%) -> full text 219 (68.9%) | a 185 b 11 c 34 d 88 | exact McNemar P=0.00082 | difference +7.2 pp (95% CI +3.1 to +11.3)
+  both models: abstract vs full text               abstract 171 (53.8%) -> full text 217 (68.2%) | a 162 b 9 c 55 d 92 | exact McNemar P=3.5e-09 | difference +14.5 pp (95% CI +9.7 to +19.1)
+
+2. Table 3 model with abstract-level and full-text outcomes, same model (n = 317 with a year; covariates from the first pass)
+  first pass, abstracts        testing 169 | per year 1.47 (1.11-1.93) | survey or interview 0.24 (0.11-0.54)
+  GPT-6.1 Sol, abstracts       testing 182 | per year 1.31 (1.00-1.71) | survey or interview 0.28 (0.13-0.63)
+  GPT-6.1 Sol, full text       testing 245 | per year 1.23 (0.94-1.62) | survey or interview 1.96 (0.76-5.05)
+  Gemini 4 Argon, abstracts    testing 196 | per year 1.51 (1.16-1.98) | survey or interview 0.45 (0.20-0.99)
+  Gemini 4 Argon, full text    testing 219 | per year 1.21 (0.94-1.56) | survey or interview 1.29 (0.56-2.98)
+  both models, abstracts       testing 171 | per year 1.34 (1.02-1.77) | survey or interview 0.23 (0.10-0.51)
+  both models, full text       testing 217 | per year 1.28 (0.99-1.65) | survey or interview 1.39 (0.61-3.19)
+    GPT-6.1 Sol, abstracts     survey_interview         n  82 | testing 36 (44%)
+    GPT-6.1 Sol, abstracts     output_audit_benchmark   n  97 | testing 64 (66%)
+    Gemini 4 Argon, abstracts  survey_interview         n  82 | testing 47 (57%)
+    Gemini 4 Argon, abstracts  output_audit_benchmark   n  97 | testing 66 (68%)
+
+3. Study-level attribution of the full-text increase (both models), with the LLM reader's quote sorting
+  newly counted by both models (first pass not): 63
+  of these, counted only through privacy or dependency findings sorted as reported concerns or no measurement: 20
+  of these, with no agreed dimension at all (each model listed different dimensions): 0
+  both models, after removing concern-only privacy and dependency labels: 192 of 318 (60.4%; Wilson 95% CI 54.9 to 65.6)
+  first-pass inclusions that would no longer count on that rule: 5
+  'not a measurement' G043 (privacy): agreed dims ['adverse', 'dependency', 'privacy']; still counted after removal: True
+  survey_interview         n  82 | both models 63 (77%) | after removing concern-only labels 45 (55%)
+  output_audit_benchmark   n  97 | both models 64 (66%) | after removing concern-only labels 63 (65%)
+
+4. Truncation
+  complete papers        n 291 | both models 194 (66.7%; 95% CI 61.1 to 71.8) | first pass 153 (52.6%)
+  cut at 12,000 words    n  27 | both models 23 (85.2%; 95% CI 67.5 to 94.1) | first pass 16 (59.3%)
+
+5. Tested (full text, both models, n = 217) versus discussed (195 reviews and conceptual papers); descriptive
+  harmful output   tested  73 of 217 (33.6%) | discussed  64 of 195 (32.8%) | difference +0.8 pp (95% CI -8.3 to +9.8)
+  crisis handling  tested  67 of 217 (30.9%) | discussed  35 of 195 (17.9%) | difference +12.9 pp (95% CI +4.6 to +20.9)
+  hallucination    tested  38 of 217 (17.5%) | discussed  25 of 195 (12.8%) | difference +4.7 pp (95% CI -2.3 to +11.6)
+  bias             tested  48 of 217 (22.1%) | discussed  57 of 195 (29.2%) | difference -7.1 pp (95% CI -15.5 to +1.3)
+  privacy          tested  68 of 217 (31.3%) | discussed  75 of 195 (38.5%) | difference -7.1 pp (95% CI -16.2 to +2.1)
+  dependency       tested  62 of 217 (28.6%) | discussed  45 of 195 (23.1%) | difference +5.5 pp (95% CI -3.0 to +13.8)
+  guardrails       tested  39 of 217 (18.0%) | discussed  12 of 195 (6.2%) | difference +11.8 pp (95% CI +5.6 to +18.0)
+  adverse events   tested  32 of 217 (14.7%) | discussed  27 of 195 (13.8%) | difference +0.9 pp (95% CI -6.0 to +7.7)
+  human oversight  tested   7 of 217 (3.2%) | discussed  41 of 195 (21.0%) | difference -17.8 pp (95% CI -24.3 to -11.7)
+  privacy, system  tested  12 of 217 (5.5%) | difference from discussed -32.9 pp (95% CI -40.3 to -25.3)
