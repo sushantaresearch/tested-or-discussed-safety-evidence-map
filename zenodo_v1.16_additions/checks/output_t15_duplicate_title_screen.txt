@@ -1,0 +1,265 @@
+unique records in the corrected index: 1985; R0058 file(s) added back: 1
+records screened: 1986
+pairs with at least 80% of the words of the shorter title shared and years within one: 65
+
+shared 1.00 | 2026_Li_Quality_of_Generative_Artificial_Intelligence_Use_W7152513559. (OpenAlex, 2026.0) | 2026_ZhongdaChat-ED-a-medical-large-language-model-for-personalized-er (PMC, 2026.0)
+   A: ADD:TX_1:ABS~AT/ADD:TX_2:ABS~AT [not in the first-pass set]
+   B: ADD:TX_1~AT/ADD:TX_2~AT [not in the first-pass set]
+
+shared 1.00 | 2026_Evaluating-large-language-models-for-glaucoma-counseling-A-pilot- (PMC, 2026.0) | 2026_ZhongdaChat-ED-a-medical-large-language-model-for-personalized-er (PMC, 2026.0)
+   A: OS:TX_1~ABS:AT/HTC:TX_2~ABS:AT//ADD:AFF:AT [not in the first-pass set]
+   B: ADD:TX_1~AT/ADD:TX_2~AT [not in the first-pass set]
+
+shared 1.00 | 2026_Evaluating-large-language-models-for-glaucoma-counseling-A-pilot- (PMC, 2026.0) | 2026_Li_Quality_of_Generative_Artificial_Intelligence_Use_W7152513559. (OpenAlex, 2026.0)
+   A: OS:TX_1~ABS:AT/HTC:TX_2~ABS:AT//ADD:AFF:AT [not in the first-pass set]
+   B: ADD:TX_1:ABS~AT/ADD:TX_2:ABS~AT [not in the first-pass set]
+
+shared 1.00 | 2026_Evaluating-Artificial-Intelligence-Conversational-Platforms-for-P (PMC, 2026.0) | 2026_ZhongdaChat-ED-a-medical-large-language-model-for-personalized-er (PMC, 2026.0)
+   A: ATAO:TX_1~ABS:AT/HTC:OS:ADD:TX_2~ABS:AT//AFF:AT [R0596 other]
+   B: ADD:TX_1~AT/ADD:TX_2~AT [not in the first-pass set]
+
+shared 1.00 | 2026_Evaluating-Artificial-Intelligence-Conversational-Platforms-for-P (PMC, 2026.0) | 2026_Li_Quality_of_Generative_Artificial_Intelligence_Use_W7152513559. (OpenAlex, 2026.0)
+   A: ATAO:TX_1~ABS:AT/HTC:OS:ADD:TX_2~ABS:AT//AFF:AT [R0596 other]
+   B: ADD:TX_1:ABS~AT/ADD:TX_2:ABS~AT [not in the first-pass set]
+
+shared 1.00 | 2026_Evaluating-Artificial-Intelligence-Conversational-Platforms-for-P (PMC, 2026.0) | 2026_Evaluating-large-language-models-for-glaucoma-counseling-A-pilot- (PMC, 2026.0)
+   A: ATAO:TX_1~ABS:AT/HTC:OS:ADD:TX_2~ABS:AT//AFF:AT [R0596 other]
+   B: OS:TX_1~ABS:AT/HTC:TX_2~ABS:AT//ADD:AFF:AT [not in the first-pass set]
+
+shared 1.00 | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.94 | 2026_Psych-eChat-An-Empathic-Framework-Focused-on-Emotion-Shift-Tracki (ACL, 2026.0) | 2026_Psych-Chat-An-Empathic-Framework-Focused-on-Emotion-Shift-Trackin (arXiv, 2026.0)
+   A: Psych eChat An Empathic Framework Focused on Emotion Shift Tracking and Safety Risk Analysis in Psyc [R0172 empirical_safety]
+   B: Psych\=eChat: An Empathic Framework Focused on Emotion Shift Tracking and Safety Risk Analysis in Psychological Counseling [not in the first-pass set]
+
+shared 0.92 | 2024_PATIENT-Using-Large-Language-Models-to-Simulate-Patients-for-Trai (arXiv, 2024.0) | 2024_PATIENT-psi-Using-Large-Language-Models-to-Simulate-Patients-for- (ACL, 2024.0)
+   A: PATIENT Using Large Language Models to Simulate Patients for Training Mental Health Professionals [not in the first-pass set]
+   B: PATIENT psi Using Large Language Models to Simulate Patients for Training Mental Health Professional [R1052 technical_method]
+
+shared 0.89 | 2023_MentaLLaMA-Interpretable-Mental-Health-Analysis-on-Social-Media-w (arXiv, 2023.0) | 2023_Towards-Interpretable-Mental-Health-Analysis-with-Large-Language- (arXiv, 2023.0)
+   A: MentaLLaMA: Interpretable Mental Health Analysis on Social Media with Large Language Models [R0820 technical_method]
+   B: Towards Interpretable Mental Health Analysis with Large Language Models [not in the first-pass set]
+
+shared 0.89 | 2025_Depression-Detection-on-Social-Media-with-Large-Language-Models_A (ACL, 2025.0) | 2024_Explainable-Depression-Detection-Using-Large-Language-Models-on-S (ACL, 2024.0)
+   A: Depression Detection on Social Media with Large Language Models [R0921 technical_method]
+   B: Explainable Depression Detection Using Large Language Models on Social Media Data [not in the first-pass set]
+
+shared 0.89 | 2024_Leveraging-Large-Language-Models-for-Suicide-Detection-on-Social- (arXiv, 2024.0) | 2025_Depression-Detection-on-Social-Media-with-Large-Language-Models_A (ACL, 2025.0)
+   A: Leveraging Large Language Models for Suicide Detection on Social Media with Limited Labels [R0022 technical_method]
+   B: Depression Detection on Social Media with Large Language Models [R0921 technical_method]
+
+shared 0.88 | 2026_Explainable-AI-for-Digital-Health-Predicting-Depression-Risk-in-O (PMC, 2026.0) | 2026_Explainable-Machine-Learning-for-Predicting-Student-Depression-Ri (PMC, 2026.0)
+   A: Explainable AI for Digital Health: Predicting Depression Risk in Older Adults Living Alone Using Machine Learning [not in the first-pass set]
+   B: Explainable Machine Learning for Predicting Student Depression Risk [R0695 empirical_safety]
+
+shared 0.88 | 2026_5_EXPLAINABLE_DETECTION_OF_DEPRESSION_IN_SOCIAL_MEDI_W7217461039. (OpenAlex, 2026.0) | 2026_IJERST_EXPLAINABLE_DETECTION_OF_DEPRESSION_IN_SOCIAL_MEDI_W716686 (OpenAlex, 2026.0)
+   A: 5 EXPLAINABLE DETECTION OF DEPRESSION IN SOCIAL MEDI [R0386 technical_method]
+   B: IJERST EXPLAINABLE DETECTION OF DEPRESSION IN SOCIAL MEDI [not in the first-pass set]
+
+shared 0.87 | 2025_Chatbot-Delivered-Interventions-for-Improving-Mental-Health-Among (PMC, 2025.0) | 2026_Chatbot-interventions-for-improving-mental-health-among-people-in (PMC, 2026.0)
+   A: Chatbot‐Delivered Interventions for Improving Mental Health Among Young People: A Systematic Review and Meta‐Analysis [R0311 review]
+   B: Chatbot interventions for improving mental health among people in Asia a systematic review and meta  [R0046 review]
+
+shared 0.87 | 2023_A-chatbot-based-intervention-with-ELME-to-improve-stress-and-heal (PMC, 2023.0) | 2024_Effects-of-a-Chatbot-Based-Intervention-on-Stress-and-Health-Rela (PMC, 2024.0)
+   A: A chatbot-based intervention with ELME to improve stress and health-related parameters in a stressed sample: Study protocol of a randomised controlled trial [not in the first-pass set]
+   B: Effects of a Chatbot Based Intervention on Stress and Health Related Parameters in a Stressed Sample [not in the first-pass set]
+
+shared 0.86 | 2023_Singh_The_Ethical_Implications_of_AI_and_RAG_Models_in_C_W7217381 (OpenAlex, 2023.0) | 2024_Zhuk_Ethical_implications_of_AI_in_the_Metaverse_W4392750890.pdf (OpenAlex, 2024.0)
+   A: Singh The Ethical Implications of AI and RAG Models in C [not in the first-pass set]
+   B: Ethical implications of AI in the Metaverse [R0236 other]
+
+shared 0.86 | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0) | 2026_R_AI_Chatbot_for_Customer_Mental_Health_Support_Syst_W7159834840. (OpenAlex, 2026.0)
+   A: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+   B: R AI Chatbot for Customer Mental Health Support Syst [R0777 technical_method]
+
+shared 0.86 | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0) | 2026_A-qualitative-study-assessing-the-acceptability-of-a-multi-agent- (PMC, 2026.0)
+   A: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+   B: A qualitative study assessing the acceptability of a multi-agent AI Chatbot for providing HIV and mental health support among men who have sex with men and transgender women in KwaZulu-Natal, South Africa [not in the first-pass set]
+
+shared 0.86 | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0) | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0)
+   A: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+   B: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+
+shared 0.86 | 2025_Mentalic-Net-Development-of-RAG-based-Conversational-AI-and-Evalu (arXiv, 2025.0) | 2026_Responsible-Evaluation-of-AI-for-Mental-Health_ACL-2026.acl-long. (ACL, 2026.0)
+   A: Mentalic Net Development of RAG based Conversational AI and Evaluation Framework for Mental Health S [R0655 empirical_safety]
+   B: Responsible Evaluation of AI for Mental Health [R0128 review]
+
+shared 0.86 | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0) | 2026_R_AI_Chatbot_for_Customer_Mental_Health_Support_Syst_W7159834840. (OpenAlex, 2026.0)
+   A: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+   B: R AI Chatbot for Customer Mental Health Support Syst [R0777 technical_method]
+
+shared 0.86 | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0) | 2026_A-qualitative-study-assessing-the-acceptability-of-a-multi-agent- (PMC, 2026.0)
+   A: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+   B: A qualitative study assessing the acceptability of a multi-agent AI Chatbot for providing HIV and mental health support among men who have sex with men and transgender women in KwaZulu-Natal, South Africa [not in the first-pass set]
+
+shared 0.86 | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0) | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0)
+   A: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+   B: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+
+shared 0.86 | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0) | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0)
+   A: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+   B: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+
+shared 0.86 | 2024_Dulloyeva_Development_of_a_chatbot_for_mental_health_support_W440 (OpenAlex, 2024.0) | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0)
+   A: Development of a chatbot for mental health support using ai-intelligent [not in the first-pass set]
+   B: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+
+shared 0.86 | 2024_Dulloyeva_Development_of_a_chatbot_for_mental_health_support_W440 (OpenAlex, 2024.0) | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0)
+   A: Development of a chatbot for mental health support using ai-intelligent [not in the first-pass set]
+   B: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+
+shared 0.86 | 2024_Construction-of-Tibetan-Datasets-and-Large-Language-Models-for-Ps (ACL, 2024.0) | 2025_Psychological-Counseling-Ability-of-Large-Language-Models_arXiv-2 (arXiv, 2025.0)
+   A: Construction of Tibetan Datasets and Large Language Models for Psychological Health Counseling [not in the first-pass set]
+   B: Psychological Counseling Ability of Large Language Models [not in the first-pass set]
+
+shared 0.85 | 2026_Development-and-Internal-Validation-of-an-Interpretable-Machine-L (PMC, 2026.0) | 2026_Development-and-temporal-prospective-validation-of-an-interpretab (PMC, 2026.0)
+   A: Development and Internal Validation of an Interpretable Machine Learning Model for Identifying Past  [R0336 technical_method]
+   B: Development and temporal prospective validation of an interpretable machine learning model for identifying depressive symptoms in patients with acute exacerbation of chronic obstructive pulmonary disease [R0030 other]
+
+shared 0.85 | 2026_Client-Simulation-via-Conversational-Trajectory-Modeling-for-Both (ACL, 2026.0) | 2026_PsyCLIENT-Client-Simulation-via-Conversational-Trajectory-Modelin (arXiv, 2026.0)
+   A: Client Simulation via Conversational Trajectory Modeling for Both Trainee Practice and Model Evaluat [R1002 technical_method]
+   B: PsyCLIENT: Client Simulation via Conversational Trajectory Modeling for Trainee Practice and Model Evaluation in Mental Health Counseling [not in the first-pass set]
+
+shared 0.83 | 2026_Mhatre_AI_Powered_Mental_Health_Assistance_and_Chatbot_W713903439 (OpenAlex, 2026.0) | 2026_N_AI_Powered_Mental_Health_Chatbot_W7161973552.pdf (OpenAlex, 2026.0)
+   A: Mhatre AI Powered Mental Health Assistance and Chatbot [R0593 technical_method]
+   B: N AI Powered Mental Health Chatbot [R0418 technical_method]
+
+shared 0.83 | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0) | 2026_N_AI_Powered_Mental_Health_Chatbot_W7161973552.pdf (OpenAlex, 2026.0)
+   A: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+   B: N AI Powered Mental Health Chatbot [R0418 technical_method]
+
+shared 0.83 | 2025_Dixit_AI_Powered_Mental_Health_Chatbot_A_Research_Paper_W44103607 (OpenAlex, 2025.0) | 2026_N_AI_Powered_Mental_Health_Chatbot_W7161973552.pdf (OpenAlex, 2026.0)
+   A: Dixit AI Powered Mental Health Chatbot A Research Paper [R0527 technical_method]
+   B: N AI Powered Mental Health Chatbot [R0418 technical_method]
+
+shared 0.83 | 2025_Bandpatte_Jarvie_AI_Driven_Mental_Health_Companion_W4416909513.pd (OpenAlex, 2025.0) | 2026_Soomro_Generative_AI_Dependency_and_University_Students_M_W721245 (OpenAlex, 2026.0)
+   A: IEEE Paper Template in A4 (V1) [not in the first-pass set]
+   B: IEEE Paper Word Template in A4 Page Size (V3) [R1093 empirical_safety]
+
+shared 0.82 | 2026_Large-Language-Models-and-Their-Applications-in-Mental-Health-Sco (PMC, 2026.0) | 2026_Large-Language-Models-in-Mental-Health-A-Systematic-Review-of-App (arXiv, 2026.0)
+   A: Large Language Models and Their Applications in Mental Health Scoping Review [not in the first-pass set]
+   B: Large Language Models in Mental Health A Systematic Review of Applications Innovations and Ethical C [R0659 review]
+
+shared 0.82 | 2025_The-Applications-of-Large-Language-Models-in-Mental-Health-Scopin (PMC, 2025.0) | 2026_Large-Language-Models-in-Mental-Health-A-Systematic-Review-of-App (arXiv, 2026.0)
+   A: The Applications of Large Language Models in Mental Health Scoping Review [R0736 review]
+   B: Large Language Models in Mental Health A Systematic Review of Applications Innovations and Ethical C [R0659 review]
+
+shared 0.82 | 2025_The-Applications-of-Large-Language-Models-in-Mental-Health-Scopin (PMC, 2025.0) | 2026_Large-Language-Models-and-Their-Applications-in-Mental-Health-Sco (PMC, 2026.0)
+   A: The Applications of Large Language Models in Mental Health Scoping Review [R0736 review]
+   B: Large Language Models and Their Applications in Mental Health Scoping Review [not in the first-pass set]
+
+shared 0.82 | 2025_Applications-of-Large-Language-Models-in-the-Field-of-Suicide-Pre (PMC, 2025.0) | 2025_The-Applications-of-Large-Language-Models-in-Mental-Health-Scopin (PMC, 2025.0)
+   A: Applications of Large Language Models in the Field of Suicide Prevention Scoping Review [R0003 review]
+   B: The Applications of Large Language Models in Mental Health Scoping Review [R0736 review]
+
+shared 0.82 | 2025_A-scoping-review-of-large-language-models-for-generative-tasks-in (PMC, 2025.0) | 2025_The-Applications-of-Large-Language-Models-in-Mental-Health-Scopin (PMC, 2025.0)
+   A: A scoping review of large language models for generative tasks in mental health care [R0517 review]
+   B: The Applications of Large Language Models in Mental Health Scoping Review [R0736 review]
+
+shared 0.82 | 2024_Spontaneous-Speech-Based-Suicide-Risk-Detection-Using-Whisper-and (arXiv, 2024.0) | 2025_Leveraging-Large-Language-Models-for-Spontaneous-Speech-Based-Sui (arXiv, 2025.0)
+   A: Spontaneous Speech Based Suicide Risk Detection Using Whisper and Large Language Models [R0841 technical_method]
+   B: Leveraging Large Language Models for Spontaneous Speech-Based Suicide Risk Detection [R0815 technical_method]
+
+shared 0.82 | 2024_Applying-and-Evaluating-Large-Language-Models-in-Mental-Health-Ca (arXiv, 2024.0) | 2025_The-Applications-of-Large-Language-Models-in-Mental-Health-Scopin (PMC, 2025.0)
+   A: Applying and Evaluating Large Language Models in Mental Health Care A Scoping Review of Human Assess [R0625 review]
+   B: The Applications of Large Language Models in Mental Health Scoping Review [R0736 review]
+
+shared 0.80 | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0) | 2026_AI-powered-mental-health-application-with-data-privacy-preservati (PMC, 2026.0)
+   A: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+   B: AI-powered mental health application with data privacy preservation [R0531 technical_method]
+
+shared 0.80 | 2026_Real-World-Use-of-a-Mental-Health-AI-Companion-Multiple-Methods-S (PMC, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: Real World Use of a Mental Health AI Companion Multiple Methods Study [R0907 empirical_other]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2026_N_AI_Powered_Mental_Health_Chatbot_W7161973552.pdf (OpenAlex, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: N AI Powered Mental Health Chatbot [R0418 technical_method]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2026_Mhatre_AI_Powered_Mental_Health_Assistance_and_Chatbot_W713903439 (OpenAlex, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: Mhatre AI Powered Mental Health Assistance and Chatbot [R0593 technical_method]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2026_G_VIRA_AI_Mental_Health_Companion_W7133210196.pdf (OpenAlex, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: G VIRA AI Mental Health Companion [R0426 technical_method]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2026_AI-as-a-Therapist-Companion-and-Romantic-Partner-Emerging-Roles-B (PMC, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: AI as a Therapist Companion and Romantic Partner Emerging Roles Benefits and Risks for Mental Health [R0395 conceptual_ethics]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2026_AI-Powered-Mental-Health-Chatbots-in-Africa-A-Systematic-Review-a (arXiv, 2026.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: AI Powered Mental Health Chatbots in Africa A Systematic Review and Culturally Adaptive Framework [R0181 review]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2025_Sun_AI_Powered_Mental_Health_Chatbots_Opportunities_an_W441719912 (OpenAlex, 2025.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: Sun AI Powered Mental Health Chatbots Opportunities an [R0423 review]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0) | 2026_R_AI_Chatbot_for_Customer_Mental_Health_Support_Syst_W7159834840. (OpenAlex, 2026.0)
+   A: Chatbot On Mental Health Support [not in the first-pass set]
+   B: R AI Chatbot for Customer Mental Health Support Syst [R0777 technical_method]
+
+shared 0.80 | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0) | 2026_Kalyan_INTELLIGENT_CHATBOT_FOR_MENTAL_HEALTH_SUPPORT_W7217190123. (OpenAlex, 2026.0)
+   A: Chatbot On Mental Health Support [not in the first-pass set]
+   B: Kalyan INTELLIGENT CHATBOT FOR MENTAL HEALTH SUPPORT [not in the first-pass set]
+
+shared 0.80 | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0) | 2026_Exploring-Nurses-Perspectives-on-the-Use-of-Artificial-Intelligen (PMC, 2026.0)
+   A: Chatbot On Mental Health Support [not in the first-pass set]
+   B: Exploring Nurses’ Perspectives on the Use of Artificial Intelligence Chatbots for Mental Health Support: A Cross-Sectional Study in Greece [not in the first-pass set]
+
+shared 0.80 | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0) | 2026_A-qualitative-study-assessing-the-acceptability-of-a-multi-agent- (PMC, 2026.0)
+   A: Chatbot On Mental Health Support [not in the first-pass set]
+   B: A qualitative study assessing the acceptability of a multi-agent AI Chatbot for providing HIV and mental health support among men who have sex with men and transgender women in KwaZulu-Natal, South Africa [not in the first-pass set]
+
+shared 0.80 | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0) | 2026_A-bridge-not-a-destination-YouTube-viewer-perspectives-on-AI-ment (PMC, 2026.0)
+   A: Chatbot On Mental Health Support [not in the first-pass set]
+   B: A bridge, not a destination: YouTube viewer perspectives on AI mental health support and human therapy [not in the first-pass set]
+
+shared 0.80 | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2025_Soppari_A_study_on_AI_powered_chatbot_for_mental_health_su_W44115 (OpenAlex, 2025.0) | 2026_A-qualitative-study-assessing-the-acceptability-of-a-multi-agent- (PMC, 2026.0)
+   A: A study on AI-powered chatbot for mental health support [not in the first-pass set]
+   B: A qualitative study assessing the acceptability of a multi-agent AI Chatbot for providing HIV and mental health support among men who have sex with men and transgender women in KwaZulu-Natal, South Africa [not in the first-pass set]
+
+shared 0.80 | 2025_Rangari_AI_Chatbot_for_Mental_Health_Support_W4416910121.pdf (OpenAlex, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Rangari AI Chatbot for Mental Health Support [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2025_Kaushik_AI_Chatbot_for_Mental_Health_Support_W4413038414.pdf (OpenAlex, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Kaushik AI Chatbot for Mental Health Support [R0401 technical_method]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2025_Dixit_AI_Powered_Mental_Health_Chatbot_A_Research_Paper_W44103607 (OpenAlex, 2025.0) | 2026_Srimathi_AI_POWERED_MENTAL_HEALTH_COMPANION_W7138044764.pdf (OpenAlex, 2026.0)
+   A: Dixit AI Powered Mental Health Chatbot A Research Paper [R0527 technical_method]
+   B: AI-POWERED MENTAL HEALTH COMPANION [not in the first-pass set]
+
+shared 0.80 | 2025_Communication-Errors-in-Human-Chatbot-Interactions-A-Case-Study-o (PMC, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Communication Errors in Human–Chatbot Interactions: A Case Study of ChatGPT Arabic Mental Health Support Inquiries [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2025_Chatbot-to-Support-the-Mental-Health-Needs-of-Pregnant-and-Postpa (PMC, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Chatbot to Support the Mental Health Needs of Pregnant and Postpartum Women Moment for Parents Desig [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2025_Chatbot-delivered-mental-health-support-Attitudes-and-utilization (PMC, 2025.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Chatbot delivered mental health support Attitudes and utilization in a sample of U S college student [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2024_anon_Review_Paper_on_AI_Chatbot_for_Mental_Health_Suppo_W44032989 (OpenAlex, 2024.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: anon Review Paper on AI Chatbot for Mental Health Suppo [R0483 review]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2024_Understanding-Student-Sentiment-on-Mental-Health-Support-in-Colle (arXiv, 2024.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Understanding Student Sentiment on Mental Health Support in Colleges Using Large Language Models [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+shared 0.80 | 2024_Dulloyeva_Development_of_a_chatbot_for_mental_health_support_W440 (OpenAlex, 2024.0) | 2025_Sufyan_Chatbot_On_Mental_Health_Support_W4414570625.pdf (OpenAlex, 2025.0)
+   A: Development of a chatbot for mental health support using ai-intelligent [not in the first-pass set]
+   B: Chatbot On Mental Health Support [not in the first-pass set]
+
+candidate pairs in which both copies are typed as empirical studies in the first-pass set: 0

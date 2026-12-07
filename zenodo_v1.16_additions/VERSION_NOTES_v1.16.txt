@@ -1,0 +1,14 @@
+Version 1.16 (7 December 2026)
+
+Keeps every file of version 1.15 unchanged (nothing deleted or overwritten) and adds:
+- collection_and_checks_2026-12-07.zip: the script that collected the PDFs of the two-stage collection (collector.py) and its log (run.log, 26 October 2026);
+  five post hoc checks made on the corrected data of corrected_rerun_v2_2026-12-07.zip: the technical-method denominator sensitivity (t11), the discussed shares
+  of reviews and conceptual papers by model family (t12), the predictive intervals for system-level privacy tests (t13), the Table 2 comparison with and without
+  two review protocols (t14) and a fuzzy title screen for preprint and conference-version pairs (t15); a checksum list of the 13 earlier archives and scripts
+  that the paper cites; a licence statement; SHA256SUMS.txt.
+- README_collection_and_checks_v1.16.md: what the archive holds, what the collection script covers and does not cover, and how to rerun the checks.
+- VERSION_NOTES_v1.16.txt: this note.
+
+No number of version 1.14 or 1.15 changes. The Harvard Dataverse copy holds version 1.12, with the data as coded before the corrections; the corrected data are in
+corrected_rerun_v2_2026-12-07.zip of version 1.14 and later. The 500 OpenAlex-sourced PDFs of the corpus are not covered by the collection script and their
+queries were not recorded. Licence: CC BY 4.0.

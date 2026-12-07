@@ -1,0 +1,657 @@
+2026-10-26 00:15:58 start: target=12, already have 0
+2026-10-26 00:16:02 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:02 collected ai_mental_health (cited_by_count:desc): 150 with pdf links
+2026-10-26 00:16:03 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:03 collected ml_disorders (cited_by_count:desc): 126 with pdf links
+2026-10-26 00:16:04 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:04 collected digital_mh (cited_by_count:desc): 154 with pdf links
+2026-10-26 00:16:05 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:05 collected reviews (cited_by_count:desc): 155 with pdf links
+2026-10-26 00:16:05 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:05 collected multimodal_sensing (cited_by_count:desc): 161 with pdf links
+2026-10-26 00:16:07 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:07 collected ai_counselling_therapy (cited_by_count:desc): 131 with pdf links
+2026-10-26 00:16:08 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:08 collected youth_students (cited_by_count:desc): 155 with pdf links
+2026-10-26 00:16:11 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:11 collected chatbots (cited_by_count:desc): 161 with pdf links
+2026-10-26 00:16:12 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:12 collected nlp_social_media (cited_by_count:desc): 149 with pdf links
+2026-10-26 00:16:14 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:14 collected ethics_governance (cited_by_count:desc): 155 with pdf links
+2026-10-26 00:16:21 openalex http 401: {"error":"API key required for cursor paging","message":"Paging past the first page with cursor= needs a free API key. Get one in a minute at https://openalex.org/settings/api"}
+2026-10-26 00:16:21 collected llm_counselling (cited_by_count:desc): 165 with pdf links
+2026-10-26 00:16:21 candidate pool (cited_by_count:desc): 1289 unique works
+2026-10-26 00:16:31 progress: 10 / 12 saved
+2026-10-26 00:16:34 progress: 12 / 12 saved
+2026-10-26 00:16:43 DONE: 12 valid PDFs saved (target 12)
+2026-10-26 00:19:27 start: target=1500, already have 12
+2026-10-26 00:20:15 collected chatbots (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:20:16 collected nlp_social_media (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:20:21 collected digital_mh (cited_by_count:desc): 315 with pdf links
+2026-10-26 00:20:24 collected ml_disorders (cited_by_count:desc): 251 with pdf links
+2026-10-26 00:20:49 collected reviews (cited_by_count:desc): 817 with pdf links
+2026-10-26 00:20:55 collected youth_students (cited_by_count:desc): 777 with pdf links
+2026-10-26 00:21:25 collected multimodal_sensing (cited_by_count:desc): 1563 with pdf links
+2026-10-26 00:21:27 collected ai_counselling_therapy (cited_by_count:desc): 1000 with pdf links
+2026-10-26 00:21:42 collected ethics_governance (cited_by_count:desc): 2799 with pdf links
+2026-10-26 00:23:43 start: target=1500, already have 12
+2026-10-26 00:23:44 openalex http 429, retry 0
+2026-10-26 00:23:44 openalex http 429, retry 0
+2026-10-26 00:23:45 openalex http 429, retry 0
+2026-10-26 00:23:46 openalex http 429, retry 0
+2026-10-26 00:23:46 openalex http 429, retry 0
+2026-10-26 00:23:47 openalex http 429, retry 0
+2026-10-26 00:23:47 openalex http 429, retry 0
+2026-10-26 00:23:47 openalex http 429, retry 0
+2026-10-26 00:23:48 openalex http 429, retry 0
+2026-10-26 00:23:49 openalex http 429, retry 0
+2026-10-26 00:23:49 openalex http 429, retry 0
+2026-10-26 00:23:50 openalex http 429, retry 1
+2026-10-26 00:23:50 openalex http 429, retry 1
+2026-10-26 00:23:51 openalex http 429, retry 1
+2026-10-26 00:23:51 openalex http 429, retry 1
+2026-10-26 00:23:52 openalex http 429, retry 1
+2026-10-26 00:23:52 openalex http 429, retry 1
+2026-10-26 00:23:53 openalex http 429, retry 1
+2026-10-26 00:23:53 openalex http 429, retry 1
+2026-10-26 00:23:54 openalex http 429, retry 1
+2026-10-26 00:23:54 openalex http 429, retry 1
+2026-10-26 00:23:55 openalex http 429, retry 1
+2026-10-26 00:24:01 openalex http 429, retry 2
+2026-10-26 00:24:01 openalex http 429, retry 2
+2026-10-26 00:24:01 openalex http 429, retry 2
+2026-10-26 00:24:02 openalex http 429, retry 2
+2026-10-26 00:24:02 openalex http 429, retry 2
+2026-10-26 00:24:03 openalex http 429, retry 2
+2026-10-26 00:24:03 openalex http 429, retry 2
+2026-10-26 00:24:04 openalex http 429, retry 2
+2026-10-26 00:24:04 openalex http 429, retry 2
+2026-10-26 00:24:05 openalex http 429, retry 2
+2026-10-26 00:24:05 openalex http 429, retry 2
+2026-10-26 00:24:16 openalex http 429, retry 3
+2026-10-26 00:24:16 openalex http 429, retry 3
+2026-10-26 00:24:17 openalex http 429, retry 3
+2026-10-26 00:24:17 openalex http 429, retry 3
+2026-10-26 00:24:18 openalex http 429, retry 3
+2026-10-26 00:24:18 openalex http 429, retry 3
+2026-10-26 00:24:19 openalex http 429, retry 3
+2026-10-26 00:24:19 openalex http 429, retry 3
+2026-10-26 00:24:20 openalex http 429, retry 3
+2026-10-26 00:24:20 openalex http 429, retry 3
+2026-10-26 00:24:21 openalex http 429, retry 3
+2026-10-26 00:24:37 openalex http 429, retry 4
+2026-10-26 00:24:37 openalex http 429, retry 4
+2026-10-26 00:24:37 openalex http 429, retry 4
+2026-10-26 00:24:38 openalex http 429, retry 4
+2026-10-26 00:24:38 openalex http 429, retry 4
+2026-10-26 00:24:39 openalex http 429, retry 4
+2026-10-26 00:24:40 openalex http 429, retry 4
+2026-10-26 00:24:40 openalex http 429, retry 4
+2026-10-26 00:24:40 openalex http 429, retry 4
+2026-10-26 00:24:41 openalex http 429, retry 4
+2026-10-26 00:24:41 openalex http 429, retry 4
+2026-10-26 00:25:03 openalex http 429, retry 5
+2026-10-26 00:25:03 openalex http 429, retry 5
+2026-10-26 00:25:03 openalex http 429, retry 5
+2026-10-26 00:25:04 openalex http 429, retry 5
+2026-10-26 00:25:04 openalex http 429, retry 5
+2026-10-26 00:25:04 openalex http 429, retry 5
+2026-10-26 00:25:05 openalex http 429, retry 5
+2026-10-26 00:25:05 openalex http 429, retry 5
+2026-10-26 00:25:06 openalex http 429, retry 5
+2026-10-26 00:25:07 openalex http 429, retry 5
+2026-10-26 00:25:07 openalex http 429, retry 5
+2026-10-26 00:25:33 openalex http 429, retry 6
+2026-10-26 00:25:33 openalex http 429, retry 6
+2026-10-26 00:25:33 openalex http 429, retry 6
+2026-10-26 00:25:34 openalex http 429, retry 6
+2026-10-26 00:25:35 openalex http 429, retry 6
+2026-10-26 00:25:35 openalex http 429, retry 6
+2026-10-26 00:25:36 openalex http 429, retry 6
+2026-10-26 00:25:36 openalex http 429, retry 6
+2026-10-26 00:25:37 openalex http 429, retry 6
+2026-10-26 00:25:37 openalex http 429, retry 6
+2026-10-26 00:25:38 openalex http 429, retry 6
+2026-10-26 00:26:04 openalex http 429, retry 7
+2026-10-26 00:26:04 openalex http 429, retry 7
+2026-10-26 00:26:04 openalex http 429, retry 7
+2026-10-26 00:26:05 openalex http 429, retry 7
+2026-10-26 00:26:05 openalex http 429, retry 7
+2026-10-26 00:26:06 openalex http 429, retry 7
+2026-10-26 00:26:07 openalex http 429, retry 7
+2026-10-26 00:26:07 openalex http 429, retry 7
+2026-10-26 00:26:07 openalex http 429, retry 7
+2026-10-26 00:26:08 openalex http 429, retry 7
+2026-10-26 00:26:08 openalex http 429, retry 7
+2026-10-26 00:26:34 collected chatbots (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:34 collected llm_counselling (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:34 collected ai_mental_health (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:35 collected ml_disorders (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:35 collected nlp_social_media (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:36 collected digital_mh (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:37 collected ai_counselling_therapy (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:37 collected multimodal_sensing (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:26:37 collected ethics_governance (cited_by_count:desc): 0 with pdf links
+2026-10-26 00:29:42 start: target=1500, already have 12
+2026-10-26 00:29:49 europepmc chatbots: 598 works
+2026-10-26 00:29:57 europepmc llm_counselling: 1143 works
+2026-10-26 00:30:13 arxiv arxiv_llm_mh: 1141 works
+2026-10-26 00:30:31 europepmc ai_mental_health: 3985 works
+2026-10-26 00:30:38 europepmc digital_mh: 787 works
+2026-10-26 00:30:53 europepmc ml_disorders: 5874 works
+2026-10-26 00:30:54 europepmc ai_counselling_therapy: 1358 works
+2026-10-26 00:30:57 arxiv arxiv_ml_mh: 1053 works
+2026-10-26 00:30:59 europepmc ethics_governance: 601 works
+2026-10-26 00:31:00 europepmc nlp_social_media: 4807 works
+2026-10-26 00:31:03 europepmc reviews: 412 works
+2026-10-26 00:31:04 europepmc youth_students: 871 works
+2026-10-26 00:31:09 europepmc multimodal_sensing: 1232 works
+2026-10-26 00:31:10 arxiv arxiv_ai_therapy: 531 works
+2026-10-26 00:31:10 free candidate pool: 18190 unique works (europepmc 21668, arxiv 2725 before dedupe)
+2026-10-26 00:31:37 progress: 20 / 1500 saved
+2026-10-26 00:32:13 progress: 30 / 1500 saved
+2026-10-26 00:32:36 progress: 40 / 1500 saved
+2026-10-26 00:33:04 progress: 50 / 1500 saved
+2026-10-26 00:33:27 progress: 60 / 1500 saved
+2026-10-26 00:33:58 progress: 70 / 1500 saved
+2026-10-26 00:34:26 progress: 80 / 1500 saved
+2026-10-26 00:34:54 progress: 90 / 1500 saved
+2026-10-26 00:35:23 start: target=1500, already have 99
+2026-10-26 00:37:15 progress: 100 / 1500 saved
+2026-10-26 00:37:44 progress: 110 / 1500 saved
+2026-10-26 00:38:12 progress: 120 / 1500 saved
+2026-10-26 00:38:38 progress: 130 / 1500 saved
+2026-10-26 00:39:00 progress: 140 / 1500 saved
+2026-10-26 00:39:25 progress: 150 / 1500 saved
+2026-10-26 00:39:51 progress: 160 / 1500 saved
+2026-10-26 00:40:18 progress: 170 / 1500 saved
+2026-10-26 00:42:47 start: target=1500, already have 175
+2026-10-26 00:42:56 europepmc chatbots: 598 works
+2026-10-26 00:43:05 europepmc llm_counselling: 1143 works
+2026-10-26 00:43:10 arxiv arxiv_llm_mh: 1141 works
+2026-10-26 00:43:31 arxiv arxiv_ml_mh: 1053 works
+2026-10-26 00:43:40 arxiv arxiv_ai_therapy: 531 works
+2026-10-26 00:43:43 europepmc ai_mental_health: 3985 works
+2026-10-26 00:43:50 europepmc digital_mh: 787 works
+2026-10-26 00:44:06 europepmc ai_counselling_therapy: 1358 works
+2026-10-26 00:44:10 europepmc ml_disorders: 5874 works
+2026-10-26 00:44:15 europepmc ethics_governance: 601 works
+2026-10-26 00:44:25 europepmc multimodal_sensing: 1232 works
+2026-10-26 00:44:30 europepmc youth_students: 871 works
+2026-10-26 00:44:31 europepmc reviews: 412 works
+2026-10-26 00:44:33 europepmc nlp_social_media: 4807 works
+2026-10-26 00:44:34 free candidate pool: 18190 unique works (europepmc 21668, arxiv 2725 before dedupe)
+2026-10-26 00:44:40 progress: 180 / 1500 saved
+2026-10-26 00:44:43 progress: 190 / 1500 saved
+2026-10-26 00:44:46 progress: 200 / 1500 saved
+2026-10-26 00:44:48 progress: 210 / 1500 saved
+2026-10-26 00:44:50 progress: 220 / 1500 saved
+2026-10-26 00:44:53 progress: 230 / 1500 saved
+2026-10-26 00:44:56 progress: 240 / 1500 saved
+2026-10-26 00:44:58 progress: 250 / 1500 saved
+2026-10-26 00:45:00 progress: 260 / 1500 saved
+2026-10-26 00:45:01 progress: 270 / 1500 saved
+2026-10-26 00:45:04 progress: 280 / 1500 saved
+2026-10-26 00:45:07 progress: 290 / 1500 saved
+2026-10-26 00:45:09 progress: 300 / 1500 saved
+2026-10-26 00:45:11 progress: 310 / 1500 saved
+2026-10-26 00:45:13 progress: 320 / 1500 saved
+2026-10-26 00:45:15 progress: 330 / 1500 saved
+2026-10-26 00:45:17 progress: 340 / 1500 saved
+2026-10-26 00:45:22 progress: 350 / 1500 saved
+2026-10-26 00:45:25 progress: 360 / 1500 saved
+2026-10-26 00:45:27 progress: 370 / 1500 saved
+2026-10-26 00:45:31 progress: 380 / 1500 saved
+2026-10-26 00:45:33 progress: 390 / 1500 saved
+2026-10-26 00:45:39 progress: 400 / 1500 saved
+2026-10-26 00:45:49 progress: 410 / 1500 saved
+2026-10-26 00:45:56 progress: 420 / 1500 saved
+2026-10-26 00:46:21 progress: 430 / 1500 saved
+2026-10-26 00:46:43 progress: 440 / 1500 saved
+2026-10-26 00:46:50 progress: 450 / 1500 saved
+2026-10-26 00:46:53 progress: 460 / 1500 saved
+2026-10-26 00:46:55 progress: 470 / 1500 saved
+2026-10-26 00:47:00 progress: 480 / 1500 saved
+2026-10-26 00:47:06 progress: 490 / 1500 saved
+2026-10-26 00:47:09 progress: 500 / 1500 saved
+2026-10-26 00:47:13 progress: 510 / 1500 saved
+2026-10-26 00:47:17 progress: 520 / 1500 saved
+2026-10-26 00:47:23 progress: 530 / 1500 saved
+2026-10-26 00:47:28 progress: 540 / 1500 saved
+2026-10-26 00:47:33 progress: 550 / 1500 saved
+2026-10-26 00:47:38 progress: 560 / 1500 saved
+2026-10-26 00:47:46 progress: 570 / 1500 saved
+2026-10-26 00:47:55 progress: 580 / 1500 saved
+2026-10-26 00:47:59 progress: 590 / 1500 saved
+2026-10-26 00:48:03 progress: 600 / 1500 saved
+2026-10-26 00:48:07 progress: 610 / 1500 saved
+2026-10-26 00:48:12 progress: 620 / 1500 saved
+2026-10-26 00:48:16 progress: 630 / 1500 saved
+2026-10-26 00:48:21 progress: 640 / 1500 saved
+2026-10-26 00:48:27 progress: 650 / 1500 saved
+2026-10-26 00:48:32 progress: 660 / 1500 saved
+2026-10-26 00:48:35 progress: 670 / 1500 saved
+2026-10-26 00:48:42 progress: 680 / 1500 saved
+2026-10-26 00:48:46 progress: 690 / 1500 saved
+2026-10-26 00:48:52 progress: 700 / 1500 saved
+2026-10-26 00:48:56 progress: 710 / 1500 saved
+2026-10-26 00:49:02 progress: 720 / 1500 saved
+2026-10-26 00:49:06 progress: 730 / 1500 saved
+2026-10-26 00:49:09 progress: 740 / 1500 saved
+2026-10-26 00:49:11 progress: 750 / 1500 saved
+2026-10-26 00:49:15 progress: 760 / 1500 saved
+2026-10-26 00:49:17 progress: 770 / 1500 saved
+2026-10-26 00:49:21 progress: 780 / 1500 saved
+2026-10-26 00:49:41 progress: 790 / 1500 saved
+2026-10-26 00:49:46 progress: 800 / 1500 saved
+2026-10-26 00:49:53 progress: 810 / 1500 saved
+2026-10-26 00:50:03 progress: 820 / 1500 saved
+2026-10-26 00:50:08 progress: 830 / 1500 saved
+2026-10-26 00:50:12 progress: 840 / 1500 saved
+2026-10-26 00:50:14 progress: 850 / 1500 saved
+2026-10-26 00:50:23 progress: 860 / 1500 saved
+2026-10-26 00:50:34 progress: 870 / 1500 saved
+2026-10-26 00:50:43 progress: 880 / 1500 saved
+2026-10-26 00:50:47 progress: 890 / 1500 saved
+2026-10-26 00:50:54 progress: 900 / 1500 saved
+2026-10-26 00:51:18 progress: 910 / 1500 saved
+2026-10-26 00:51:29 progress: 920 / 1500 saved
+2026-10-26 00:51:35 progress: 930 / 1500 saved
+2026-10-26 00:51:48 progress: 940 / 1500 saved
+2026-10-26 00:52:01 progress: 950 / 1500 saved
+2026-10-26 00:52:13 progress: 960 / 1500 saved
+2026-10-26 00:52:45 progress: 970 / 1500 saved
+2026-10-26 00:53:04 progress: 980 / 1500 saved
+2026-10-26 00:53:28 progress: 990 / 1500 saved
+2026-10-26 00:53:49 progress: 1000 / 1500 saved
+2026-10-26 00:54:07 progress: 1010 / 1500 saved
+2026-10-26 00:54:38 progress: 1020 / 1500 saved
+2026-10-26 00:54:50 progress: 1030 / 1500 saved
+2026-10-26 00:55:02 progress: 1040 / 1500 saved
+2026-10-26 00:55:12 progress: 1050 / 1500 saved
+2026-10-26 00:55:20 progress: 1060 / 1500 saved
+2026-10-26 00:55:24 progress: 1070 / 1500 saved
+2026-10-26 00:55:29 progress: 1080 / 1500 saved
+2026-10-26 00:55:34 progress: 1090 / 1500 saved
+2026-10-26 00:55:40 progress: 1100 / 1500 saved
+2026-10-26 00:55:47 progress: 1110 / 1500 saved
+2026-10-26 00:55:55 progress: 1120 / 1500 saved
+2026-10-26 00:56:18 progress: 1130 / 1500 saved
+2026-10-26 00:56:22 progress: 1140 / 1500 saved
+2026-10-26 00:56:28 progress: 1150 / 1500 saved
+2026-10-26 00:56:33 progress: 1160 / 1500 saved
+2026-10-26 00:56:40 progress: 1170 / 1500 saved
+2026-10-26 00:56:50 progress: 1180 / 1500 saved
+2026-10-26 00:56:56 progress: 1190 / 1500 saved
+2026-10-26 00:57:11 progress: 1200 / 1500 saved
+2026-10-26 00:57:32 progress: 1210 / 1500 saved
+2026-10-26 00:57:42 progress: 1220 / 1500 saved
+2026-10-26 00:57:57 progress: 1230 / 1500 saved
+2026-10-26 00:58:26 progress: 1240 / 1500 saved
+2026-10-26 00:58:33 progress: 1250 / 1500 saved
+2026-10-26 00:58:38 progress: 1260 / 1500 saved
+2026-10-26 00:58:42 progress: 1270 / 1500 saved
+2026-10-26 00:58:48 progress: 1280 / 1500 saved
+2026-10-26 00:59:01 progress: 1290 / 1500 saved
+2026-10-26 00:59:19 progress: 1300 / 1500 saved
+2026-10-26 00:59:28 progress: 1310 / 1500 saved
+2026-10-26 00:59:44 progress: 1320 / 1500 saved
+2026-10-26 00:59:56 progress: 1330 / 1500 saved
+2026-10-26 01:00:07 progress: 1340 / 1500 saved
+2026-10-26 01:00:15 progress: 1350 / 1500 saved
+2026-10-26 01:00:38 progress: 1360 / 1500 saved
+2026-10-26 01:00:41 progress: 1370 / 1500 saved
+2026-10-26 01:00:44 progress: 1380 / 1500 saved
+2026-10-26 01:00:46 progress: 1390 / 1500 saved
+2026-10-26 01:00:48 progress: 1400 / 1500 saved
+2026-10-26 01:00:52 progress: 1410 / 1500 saved
+2026-10-26 01:00:54 progress: 1420 / 1500 saved
+2026-10-26 01:00:57 progress: 1430 / 1500 saved
+2026-10-26 01:01:00 progress: 1440 / 1500 saved
+2026-10-26 01:01:03 progress: 1450 / 1500 saved
+2026-10-26 01:01:10 progress: 1460 / 1500 saved
+2026-10-26 01:01:16 progress: 1470 / 1500 saved
+2026-10-26 01:01:27 progress: 1480 / 1500 saved
+2026-10-26 01:01:33 progress: 1490 / 1500 saved
+2026-10-26 01:01:45 progress: 1500 / 1500 saved
+2026-10-26 01:03:05 DONE: 1500 valid PDFs saved (target 1500)
+2026-10-26 01:29:05 start: target=4500, already have 1500
+2026-10-26 01:29:05 scopus-linked ISSNs loaded: 77060
+2026-10-26 01:29:12 europepmc2 chatbots: 549 Scopus-linked works (of 605 scanned)
+2026-10-26 01:29:18 europepmc2 llm_counselling: 996 Scopus-linked works (of 1151 scanned)
+2026-10-26 01:29:25 acl anthology: 1052 relevant papers (of 137663 entries)
+2026-10-26 01:29:28 arxiv2 arxiv_llm_mh: 323 conference-tagged works (of 1141 scanned)
+2026-10-26 01:29:29 europepmc2 ai_mental_health: 2698 Scopus-linked works (of 3000 scanned)
+2026-10-26 01:29:35 europepmc2 ml_disorders: 2753 Scopus-linked works (of 3000 scanned)
+2026-10-26 01:29:35 europepmc2 digital_mh: 748 Scopus-linked works (of 795 scanned)
+2026-10-26 01:29:43 europepmc2 nlp_social_media: 2649 Scopus-linked works (of 3000 scanned)
+2026-10-26 01:29:44 europepmc2 multimodal_sensing: 1168 Scopus-linked works (of 1244 scanned)
+2026-10-26 01:29:45 europepmc2 ethics_governance: 540 Scopus-linked works (of 617 scanned)
+2026-10-26 01:29:46 europepmc2 ai_counselling_therapy: 1244 Scopus-linked works (of 1366 scanned)
+2026-10-26 01:29:47 europepmc2 youth_students: 820 Scopus-linked works (of 893 scanned)
+2026-10-26 01:29:47 europepmc2 reviews: 387 Scopus-linked works (of 419 scanned)
+2026-10-26 01:29:51 arxiv2 arxiv_ml_mh: 260 conference-tagged works (of 1053 scanned)
+2026-10-26 01:30:00 arxiv2 arxiv_ai_therapy: 180 conference-tagged works (of 531 scanned)
+2026-10-26 01:30:33 arxiv2 arxiv_x1: 268 conference-tagged works (of 1074 scanned)
+2026-10-26 01:31:31 arxiv2 arxiv_x2: 614 conference-tagged works (of 2000 scanned)
+2026-10-26 01:32:11 arxiv2 arxiv_x3: 473 conference-tagged works (of 1547 scanned)
+2026-10-26 01:32:11 v2 candidate pool: 12742 unique (pmc-scopus 14552, acl 1052, arxiv-conf 2118 before dedupe)
+2026-10-26 01:32:19 progress: 1510 / 4500 saved
+2026-10-26 01:32:24 progress: 1520 / 4500 saved
+2026-10-26 01:32:31 progress: 1530 / 4500 saved
+2026-10-26 01:32:37 progress: 1540 / 4500 saved
+2026-10-26 01:32:43 progress: 1550 / 4500 saved
+2026-10-26 01:32:51 progress: 1560 / 4500 saved
+2026-10-26 01:32:57 progress: 1570 / 4500 saved
+2026-10-26 01:33:03 progress: 1580 / 4500 saved
+2026-10-26 01:33:09 progress: 1590 / 4500 saved
+2026-10-26 01:33:17 progress: 1600 / 4500 saved
+2026-10-26 01:33:29 progress: 1610 / 4500 saved
+2026-10-26 01:33:35 progress: 1620 / 4500 saved
+2026-10-26 01:33:45 progress: 1630 / 4500 saved
+2026-10-26 01:33:52 progress: 1640 / 4500 saved
+2026-10-26 01:34:03 progress: 1650 / 4500 saved
+2026-10-26 01:34:11 progress: 1660 / 4500 saved
+2026-10-26 01:34:16 progress: 1670 / 4500 saved
+2026-10-26 01:34:22 progress: 1680 / 4500 saved
+2026-10-26 01:34:27 progress: 1690 / 4500 saved
+2026-10-26 01:34:33 progress: 1700 / 4500 saved
+2026-10-26 01:34:38 progress: 1710 / 4500 saved
+2026-10-26 01:34:43 progress: 1720 / 4500 saved
+2026-10-26 01:34:47 progress: 1730 / 4500 saved
+2026-10-26 01:34:52 progress: 1740 / 4500 saved
+2026-10-26 01:34:57 progress: 1750 / 4500 saved
+2026-10-26 01:35:03 progress: 1760 / 4500 saved
+2026-10-26 01:35:10 progress: 1770 / 4500 saved
+2026-10-26 01:35:16 progress: 1780 / 4500 saved
+2026-10-26 01:35:21 progress: 1790 / 4500 saved
+2026-10-26 01:35:30 progress: 1800 / 4500 saved
+2026-10-26 01:35:37 progress: 1810 / 4500 saved
+2026-10-26 01:35:48 progress: 1820 / 4500 saved
+2026-10-26 01:35:56 progress: 1830 / 4500 saved
+2026-10-26 01:36:02 progress: 1840 / 4500 saved
+2026-10-26 01:36:08 progress: 1850 / 4500 saved
+2026-10-26 01:36:14 progress: 1860 / 4500 saved
+2026-10-26 01:36:20 progress: 1870 / 4500 saved
+2026-10-26 01:36:26 progress: 1880 / 4500 saved
+2026-10-26 01:36:30 progress: 1890 / 4500 saved
+2026-10-26 01:36:33 progress: 1900 / 4500 saved
+2026-10-26 01:36:39 progress: 1910 / 4500 saved
+2026-10-26 01:36:49 progress: 1920 / 4500 saved
+2026-10-26 01:36:53 progress: 1930 / 4500 saved
+2026-10-26 01:36:57 progress: 1940 / 4500 saved
+2026-10-26 01:37:02 progress: 1950 / 4500 saved
+2026-10-26 01:37:09 progress: 1960 / 4500 saved
+2026-10-26 01:37:16 progress: 1970 / 4500 saved
+2026-10-26 01:37:23 progress: 1980 / 4500 saved
+2026-10-26 01:37:29 progress: 1990 / 4500 saved
+2026-10-26 01:37:33 progress: 2000 / 4500 saved
+2026-10-26 01:37:40 progress: 2010 / 4500 saved
+2026-10-26 01:37:46 progress: 2020 / 4500 saved
+2026-10-26 01:37:51 progress: 2030 / 4500 saved
+2026-10-26 01:37:56 progress: 2040 / 4500 saved
+2026-10-26 01:38:03 progress: 2050 / 4500 saved
+2026-10-26 01:38:10 progress: 2060 / 4500 saved
+2026-10-26 01:38:16 progress: 2070 / 4500 saved
+2026-10-26 01:38:20 progress: 2080 / 4500 saved
+2026-10-26 01:38:24 progress: 2090 / 4500 saved
+2026-10-26 01:38:29 progress: 2100 / 4500 saved
+2026-10-26 01:38:34 progress: 2110 / 4500 saved
+2026-10-26 01:38:38 progress: 2120 / 4500 saved
+2026-10-26 01:38:44 progress: 2130 / 4500 saved
+2026-10-26 01:38:48 progress: 2140 / 4500 saved
+2026-10-26 01:38:51 progress: 2150 / 4500 saved
+2026-10-26 01:38:55 progress: 2160 / 4500 saved
+2026-10-26 01:38:58 progress: 2170 / 4500 saved
+2026-10-26 01:39:03 progress: 2180 / 4500 saved
+2026-10-26 01:39:14 progress: 2190 / 4500 saved
+2026-10-26 01:39:20 progress: 2200 / 4500 saved
+2026-10-26 01:39:23 progress: 2210 / 4500 saved
+2026-10-26 01:39:26 progress: 2220 / 4500 saved
+2026-10-26 01:39:30 progress: 2230 / 4500 saved
+2026-10-26 01:39:34 progress: 2240 / 4500 saved
+2026-10-26 01:39:38 progress: 2250 / 4500 saved
+2026-10-26 01:39:41 progress: 2260 / 4500 saved
+2026-10-26 01:39:45 progress: 2270 / 4500 saved
+2026-10-26 01:39:49 progress: 2280 / 4500 saved
+2026-10-26 01:39:52 progress: 2290 / 4500 saved
+2026-10-26 01:39:57 progress: 2300 / 4500 saved
+2026-10-26 01:40:01 progress: 2310 / 4500 saved
+2026-10-26 01:40:05 progress: 2320 / 4500 saved
+2026-10-26 01:40:08 progress: 2330 / 4500 saved
+2026-10-26 01:40:12 progress: 2340 / 4500 saved
+2026-10-26 01:40:14 progress: 2350 / 4500 saved
+2026-10-26 01:40:17 progress: 2360 / 4500 saved
+2026-10-26 01:40:19 progress: 2370 / 4500 saved
+2026-10-26 01:40:21 progress: 2380 / 4500 saved
+2026-10-26 01:40:23 progress: 2390 / 4500 saved
+2026-10-26 01:40:24 progress: 2400 / 4500 saved
+2026-10-26 01:40:27 progress: 2410 / 4500 saved
+2026-10-26 01:40:28 progress: 2420 / 4500 saved
+2026-10-26 01:40:31 progress: 2430 / 4500 saved
+2026-10-26 01:40:34 progress: 2440 / 4500 saved
+2026-10-26 01:40:38 progress: 2450 / 4500 saved
+2026-10-26 01:40:45 progress: 2460 / 4500 saved
+2026-10-26 01:40:52 progress: 2470 / 4500 saved
+2026-10-26 01:41:10 progress: 2480 / 4500 saved
+2026-10-26 01:41:17 progress: 2490 / 4500 saved
+2026-10-26 01:41:29 progress: 2500 / 4500 saved
+2026-10-26 01:41:36 progress: 2510 / 4500 saved
+2026-10-26 01:41:43 progress: 2520 / 4500 saved
+2026-10-26 01:41:55 progress: 2530 / 4500 saved
+2026-10-26 01:42:03 progress: 2540 / 4500 saved
+2026-10-26 01:42:10 progress: 2550 / 4500 saved
+2026-10-26 01:42:22 progress: 2560 / 4500 saved
+2026-10-26 01:42:27 progress: 2570 / 4500 saved
+2026-10-26 01:42:31 progress: 2580 / 4500 saved
+2026-10-26 01:42:34 progress: 2590 / 4500 saved
+2026-10-26 01:42:37 progress: 2600 / 4500 saved
+2026-10-26 01:42:50 progress: 2610 / 4500 saved
+2026-10-26 01:43:01 progress: 2620 / 4500 saved
+2026-10-26 01:43:16 progress: 2630 / 4500 saved
+2026-10-26 01:43:32 progress: 2640 / 4500 saved
+2026-10-26 01:43:45 progress: 2650 / 4500 saved
+2026-10-26 01:43:54 progress: 2660 / 4500 saved
+2026-10-26 01:44:00 progress: 2670 / 4500 saved
+2026-10-26 01:44:02 progress: 2680 / 4500 saved
+2026-10-26 01:44:15 progress: 2690 / 4500 saved
+2026-10-26 01:44:30 progress: 2700 / 4500 saved
+2026-10-26 01:44:36 progress: 2710 / 4500 saved
+2026-10-26 01:44:43 progress: 2720 / 4500 saved
+2026-10-26 01:44:50 progress: 2730 / 4500 saved
+2026-10-26 01:44:55 progress: 2740 / 4500 saved
+2026-10-26 01:45:23 progress: 2750 / 4500 saved
+2026-10-26 01:45:32 progress: 2760 / 4500 saved
+2026-10-26 01:45:39 progress: 2770 / 4500 saved
+2026-10-26 01:45:47 progress: 2780 / 4500 saved
+2026-10-26 01:45:59 progress: 2790 / 4500 saved
+2026-10-26 01:46:13 progress: 2800 / 4500 saved
+2026-10-26 01:46:23 progress: 2810 / 4500 saved
+2026-10-26 01:46:38 progress: 2820 / 4500 saved
+2026-10-26 01:46:44 progress: 2830 / 4500 saved
+2026-10-26 01:46:46 progress: 2840 / 4500 saved
+2026-10-26 01:46:49 progress: 2850 / 4500 saved
+2026-10-26 01:46:53 progress: 2860 / 4500 saved
+2026-10-26 01:47:01 progress: 2870 / 4500 saved
+2026-10-26 01:47:13 progress: 2880 / 4500 saved
+2026-10-26 01:47:28 progress: 2890 / 4500 saved
+2026-10-26 01:47:35 progress: 2900 / 4500 saved
+2026-10-26 01:47:41 progress: 2910 / 4500 saved
+2026-10-26 01:47:46 progress: 2920 / 4500 saved
+2026-10-26 01:47:50 progress: 2930 / 4500 saved
+2026-10-26 01:47:52 progress: 2940 / 4500 saved
+2026-10-26 01:47:56 progress: 2950 / 4500 saved
+2026-10-26 01:48:05 progress: 2960 / 4500 saved
+2026-10-26 01:48:11 progress: 2970 / 4500 saved
+2026-10-26 01:48:19 progress: 2980 / 4500 saved
+2026-10-26 01:48:26 progress: 2990 / 4500 saved
+2026-10-26 01:48:41 progress: 3000 / 4500 saved
+2026-10-26 01:49:07 progress: 3010 / 4500 saved
+2026-10-26 01:49:12 progress: 3020 / 4500 saved
+2026-10-26 01:49:19 progress: 3030 / 4500 saved
+2026-10-26 01:49:29 progress: 3040 / 4500 saved
+2026-10-26 01:49:35 progress: 3050 / 4500 saved
+2026-10-26 01:49:39 progress: 3060 / 4500 saved
+2026-10-26 01:49:43 progress: 3070 / 4500 saved
+2026-10-26 01:49:58 progress: 3080 / 4500 saved
+2026-10-26 01:50:05 progress: 3090 / 4500 saved
+2026-10-26 01:50:16 progress: 3100 / 4500 saved
+2026-10-26 01:50:31 progress: 3110 / 4500 saved
+2026-10-26 01:50:40 progress: 3120 / 4500 saved
+2026-10-26 01:50:50 progress: 3130 / 4500 saved
+2026-10-26 01:51:16 progress: 3140 / 4500 saved
+2026-10-26 01:51:33 progress: 3150 / 4500 saved
+2026-10-26 01:51:38 progress: 3160 / 4500 saved
+2026-10-26 01:51:43 progress: 3170 / 4500 saved
+2026-10-26 01:51:46 progress: 3180 / 4500 saved
+2026-10-26 01:51:49 progress: 3190 / 4500 saved
+2026-10-26 01:51:52 progress: 3200 / 4500 saved
+2026-10-26 01:51:57 progress: 3210 / 4500 saved
+2026-10-26 01:52:00 progress: 3220 / 4500 saved
+2026-10-26 01:52:03 progress: 3230 / 4500 saved
+2026-10-26 01:52:07 progress: 3240 / 4500 saved
+2026-10-26 01:52:10 progress: 3250 / 4500 saved
+2026-10-26 01:52:19 progress: 3260 / 4500 saved
+2026-10-26 01:52:24 progress: 3270 / 4500 saved
+2026-10-26 01:52:32 progress: 3280 / 4500 saved
+2026-10-26 01:52:42 progress: 3290 / 4500 saved
+2026-10-26 01:52:57 progress: 3300 / 4500 saved
+2026-10-26 01:53:08 progress: 3310 / 4500 saved
+2026-10-26 01:53:11 progress: 3320 / 4500 saved
+2026-10-26 01:53:15 progress: 3330 / 4500 saved
+2026-10-26 01:53:22 progress: 3340 / 4500 saved
+2026-10-26 01:53:37 progress: 3350 / 4500 saved
+2026-10-26 01:53:49 progress: 3360 / 4500 saved
+2026-10-26 01:54:04 progress: 3370 / 4500 saved
+2026-10-26 01:54:14 progress: 3380 / 4500 saved
+2026-10-26 01:54:25 progress: 3390 / 4500 saved
+2026-10-26 01:54:29 progress: 3400 / 4500 saved
+2026-10-26 01:54:32 progress: 3410 / 4500 saved
+2026-10-26 01:54:35 progress: 3420 / 4500 saved
+2026-10-26 01:54:38 progress: 3430 / 4500 saved
+2026-10-26 01:54:40 progress: 3440 / 4500 saved
+2026-10-26 01:54:43 progress: 3450 / 4500 saved
+2026-10-26 01:54:49 progress: 3460 / 4500 saved
+2026-10-26 01:55:01 progress: 3470 / 4500 saved
+2026-10-26 01:55:10 progress: 3480 / 4500 saved
+2026-10-26 01:55:21 progress: 3490 / 4500 saved
+2026-10-26 01:55:26 progress: 3500 / 4500 saved
+2026-10-26 01:55:31 progress: 3510 / 4500 saved
+2026-10-26 01:55:33 progress: 3520 / 4500 saved
+2026-10-26 01:55:35 progress: 3530 / 4500 saved
+2026-10-26 01:55:40 progress: 3540 / 4500 saved
+2026-10-26 01:55:44 progress: 3550 / 4500 saved
+2026-10-26 01:55:48 progress: 3560 / 4500 saved
+2026-10-26 01:55:50 progress: 3570 / 4500 saved
+2026-10-26 01:55:54 progress: 3580 / 4500 saved
+2026-10-26 01:55:57 progress: 3590 / 4500 saved
+2026-10-26 01:56:01 progress: 3600 / 4500 saved
+2026-10-26 01:56:04 progress: 3610 / 4500 saved
+2026-10-26 01:56:09 progress: 3620 / 4500 saved
+2026-10-26 01:56:14 progress: 3630 / 4500 saved
+2026-10-26 01:56:17 progress: 3640 / 4500 saved
+2026-10-26 01:56:23 progress: 3650 / 4500 saved
+2026-10-26 01:56:30 progress: 3660 / 4500 saved
+2026-10-26 01:56:34 progress: 3670 / 4500 saved
+2026-10-26 01:56:37 progress: 3680 / 4500 saved
+2026-10-26 01:56:40 progress: 3690 / 4500 saved
+2026-10-26 01:56:45 progress: 3700 / 4500 saved
+2026-10-26 01:56:52 progress: 3710 / 4500 saved
+2026-10-26 01:57:01 progress: 3720 / 4500 saved
+2026-10-26 01:57:04 progress: 3730 / 4500 saved
+2026-10-26 01:57:08 progress: 3740 / 4500 saved
+2026-10-26 01:57:13 progress: 3750 / 4500 saved
+2026-10-26 01:57:18 progress: 3760 / 4500 saved
+2026-10-26 01:57:25 progress: 3770 / 4500 saved
+2026-10-26 01:57:30 progress: 3780 / 4500 saved
+2026-10-26 01:57:34 progress: 3790 / 4500 saved
+2026-10-26 01:57:50 progress: 3800 / 4500 saved
+2026-10-26 01:58:05 progress: 3810 / 4500 saved
+2026-10-26 01:58:33 progress: 3820 / 4500 saved
+2026-10-26 01:59:04 progress: 3830 / 4500 saved
+2026-10-26 01:59:19 progress: 3840 / 4500 saved
+2026-10-26 01:59:34 progress: 3850 / 4500 saved
+2026-10-26 01:59:43 progress: 3860 / 4500 saved
+2026-10-26 02:00:00 progress: 3870 / 4500 saved
+2026-10-26 02:00:26 progress: 3880 / 4500 saved
+2026-10-26 02:00:41 progress: 3890 / 4500 saved
+2026-10-26 02:00:53 progress: 3900 / 4500 saved
+2026-10-26 02:01:02 progress: 3910 / 4500 saved
+2026-10-26 02:01:08 progress: 3920 / 4500 saved
+2026-10-26 02:01:10 progress: 3930 / 4500 saved
+2026-10-26 02:01:13 progress: 3940 / 4500 saved
+2026-10-26 02:01:16 progress: 3950 / 4500 saved
+2026-10-26 02:01:20 progress: 3960 / 4500 saved
+2026-10-26 02:01:22 progress: 3970 / 4500 saved
+2026-10-26 02:01:25 progress: 3980 / 4500 saved
+2026-10-26 02:01:27 progress: 3990 / 4500 saved
+2026-10-26 02:01:29 progress: 4000 / 4500 saved
+2026-10-26 02:01:34 progress: 4010 / 4500 saved
+2026-10-26 02:01:38 progress: 4020 / 4500 saved
+2026-10-26 02:01:43 progress: 4030 / 4500 saved
+2026-10-26 02:01:46 progress: 4040 / 4500 saved
+2026-10-26 02:01:50 progress: 4050 / 4500 saved
+2026-10-26 02:01:56 progress: 4060 / 4500 saved
+2026-10-26 02:02:02 progress: 4070 / 4500 saved
+2026-10-26 02:02:08 progress: 4080 / 4500 saved
+2026-10-26 02:02:13 progress: 4090 / 4500 saved
+2026-10-26 02:02:18 progress: 4100 / 4500 saved
+2026-10-26 02:02:25 progress: 4110 / 4500 saved
+2026-10-26 02:02:30 progress: 4120 / 4500 saved
+2026-10-26 02:02:36 progress: 4130 / 4500 saved
+2026-10-26 02:02:39 progress: 4140 / 4500 saved
+2026-10-26 02:02:44 progress: 4150 / 4500 saved
+2026-10-26 02:02:51 progress: 4160 / 4500 saved
+2026-10-26 02:02:56 progress: 4170 / 4500 saved
+2026-10-26 02:03:01 progress: 4180 / 4500 saved
+2026-10-26 02:03:05 progress: 4190 / 4500 saved
+2026-10-26 02:03:06 progress: 4200 / 4500 saved
+2026-10-26 02:03:10 progress: 4210 / 4500 saved
+2026-10-26 02:03:16 progress: 4220 / 4500 saved
+2026-10-26 02:03:23 progress: 4230 / 4500 saved
+2026-10-26 02:03:28 progress: 4240 / 4500 saved
+2026-10-26 02:03:31 progress: 4250 / 4500 saved
+2026-10-26 02:03:43 progress: 4260 / 4500 saved
+2026-10-26 02:03:51 progress: 4270 / 4500 saved
+2026-10-26 02:03:56 progress: 4280 / 4500 saved
+2026-10-26 02:03:59 progress: 4290 / 4500 saved
+2026-10-26 02:04:04 progress: 4300 / 4500 saved
+2026-10-26 02:04:08 progress: 4310 / 4500 saved
+2026-10-26 02:04:20 progress: 4320 / 4500 saved
+2026-10-26 02:04:27 progress: 4330 / 4500 saved
+2026-10-26 02:04:35 progress: 4340 / 4500 saved
+2026-10-26 02:04:41 progress: 4350 / 4500 saved
+2026-10-26 02:04:49 progress: 4360 / 4500 saved
+2026-10-26 02:04:54 progress: 4370 / 4500 saved
+2026-10-26 02:04:59 progress: 4380 / 4500 saved
+2026-10-26 02:05:05 progress: 4390 / 4500 saved
+2026-10-26 02:05:12 progress: 4400 / 4500 saved
+2026-10-26 02:05:20 progress: 4410 / 4500 saved
+2026-10-26 02:05:31 progress: 4420 / 4500 saved
+2026-10-26 02:05:41 progress: 4430 / 4500 saved
+2026-10-26 02:05:46 progress: 4440 / 4500 saved
+2026-10-26 02:05:50 progress: 4450 / 4500 saved
+2026-10-26 02:05:55 progress: 4460 / 4500 saved
+2026-10-26 02:05:59 progress: 4470 / 4500 saved
+2026-10-26 02:06:04 progress: 4480 / 4500 saved
+2026-10-26 02:06:07 progress: 4490 / 4500 saved
+2026-10-26 02:06:11 progress: 4500 / 4500 saved
+2026-10-26 02:07:04 DONE: 4500 valid PDFs saved (target 4500)
+2026-10-26 02:21:32 start: target=4500, already have 4386
+2026-10-26 02:21:52 progress: 4390 / 4500 saved
+2026-10-26 02:22:03 progress: 4400 / 4500 saved
+2026-10-26 02:22:21 progress: 4410 / 4500 saved
+2026-10-26 02:22:53 progress: 4420 / 4500 saved
+2026-10-26 02:23:11 progress: 4430 / 4500 saved
+2026-10-26 02:23:59 progress: 4440 / 4500 saved
+2026-10-26 02:24:07 progress: 4450 / 4500 saved
+2026-10-26 02:24:16 progress: 4460 / 4500 saved
+2026-10-26 02:24:32 progress: 4470 / 4500 saved
+2026-10-26 02:24:46 progress: 4480 / 4500 saved
+2026-10-26 02:25:01 progress: 4490 / 4500 saved
+2026-10-26 02:25:14 progress: 4500 / 4500 saved
+2026-10-26 02:26:44 DONE: 4500 valid PDFs saved (target 4500)
+2026-10-26 02:27:47 start: target=4500, already have 4490
+2026-10-26 02:28:46 progress: 4500 / 4500 saved
+2026-10-26 02:30:54 DONE: 4500 valid PDFs saved (target 4500)

@@ -1,0 +1,95 @@
+coded empirical studies (pool) 311, of which 165 tested; with a year 310
+technical-method papers: coded set 226, controls 15, pre-screen-excluded records coded later 206 (total 447)
+all empirical studies 637, tested 175 (27.5%)
+coded set only: 165 of 311 (53.1%) -> with its technical-method papers: 165 of 537 (30.7%)
+all empirical plus all technical-method papers: 175 of 1084 (16.1%)
+
+== Table 3 primary model (check): n=310, events=165 ==
+                                                                        OR     lo      hi      p
+C(sysg, Treatment("llm"))[T.non-llm]                                 0.599  0.332   1.079  0.088
+C(dsg, Treatment("output_audit_benchmark"))[T.expert_rating]         3.524  0.935  13.287  0.063
+C(dsg, Treatment("output_audit_benchmark"))[T.log_content_analysis]  0.370  0.135   1.011  0.053
+C(dsg, Treatment("output_audit_benchmark"))[T.other]                 0.277  0.097   0.792  0.017
+C(dsg, Treatment("output_audit_benchmark"))[T.pilot_quasi]           0.410  0.137   1.227  0.111
+C(dsg, Treatment("output_audit_benchmark"))[T.rct]                   0.558  0.145   2.154  0.397
+C(dsg, Treatment("output_audit_benchmark"))[T.simulation_vignette]   2.715  0.824   8.952  0.101
+C(dsg, Treatment("output_audit_benchmark"))[T.survey_interview]      0.248  0.111   0.551  0.001
+C(settg, Treatment("general"))[T.clinical]                           0.997  0.508   1.958  0.994
+C(settg, Treatment("general"))[T.unspecified]                        0.853  0.361   2.018  0.718
+C(settg, Treatment("general"))[T.youth_student]                      1.569  0.736   3.343  0.244
+C(source, Treatment("PMC"))[T.ACL]                                   1.243  0.514   3.007  0.630
+C(source, Treatment("PMC"))[T.OpenAlex]                              1.321  0.605   2.883  0.484
+C(source, Treatment("PMC"))[T.arXiv]                                 1.752  0.855   3.592  0.126
+yr                                                                   1.411  1.067   1.866  0.016
+
+== Table 3 model plus the coded set technical-method papers that have a design code: n=489, events=165 ==
+                                                                        OR     lo     hi      p
+C(sysg, Treatment("llm"))[T.non-llm]                                 0.469  0.278  0.791  0.005
+C(dsg, Treatment("output_audit_benchmark"))[T.expert_rating]         1.803  0.740  4.391  0.194
+C(dsg, Treatment("output_audit_benchmark"))[T.log_content_analysis]  0.734  0.287  1.877  0.519
+C(dsg, Treatment("output_audit_benchmark"))[T.other]                 0.061  0.027  0.139  0.000
+C(dsg, Treatment("output_audit_benchmark"))[T.pilot_quasi]           0.469  0.171  1.285  0.141
+C(dsg, Treatment("output_audit_benchmark"))[T.rct]                   0.706  0.190  2.624  0.603
+C(dsg, Treatment("output_audit_benchmark"))[T.simulation_vignette]   1.428  0.644  3.169  0.381
+C(dsg, Treatment("output_audit_benchmark"))[T.survey_interview]      0.440  0.216  0.894  0.023
+C(settg, Treatment("general"))[T.clinical]                           0.908  0.512  1.609  0.741
+C(settg, Treatment("general"))[T.unspecified]                        1.118  0.558  2.244  0.753
+C(settg, Treatment("general"))[T.youth_student]                      1.830  0.910  3.681  0.090
+C(source, Treatment("PMC"))[T.ACL]                                   0.637  0.313  1.298  0.215
+C(source, Treatment("PMC"))[T.OpenAlex]                              0.820  0.402  1.673  0.585
+C(source, Treatment("PMC"))[T.arXiv]                                 0.778  0.431  1.403  0.404
+yr                                                                   1.249  0.990  1.576  0.061
+
+== same, technical-method papers with no design code put in the other design group: n=536, events=165 ==
+                                                                        OR     lo     hi      p
+C(sysg, Treatment("llm"))[T.non-llm]                                 0.471  0.279  0.796  0.005
+C(dsg, Treatment("output_audit_benchmark"))[T.expert_rating]         1.780  0.731  4.332  0.204
+C(dsg, Treatment("output_audit_benchmark"))[T.log_content_analysis]  0.731  0.286  1.867  0.512
+C(dsg, Treatment("output_audit_benchmark"))[T.other]                 0.046  0.020  0.104  0.000
+C(dsg, Treatment("output_audit_benchmark"))[T.pilot_quasi]           0.461  0.168  1.265  0.133
+C(dsg, Treatment("output_audit_benchmark"))[T.rct]                   0.690  0.185  2.566  0.579
+C(dsg, Treatment("output_audit_benchmark"))[T.simulation_vignette]   1.420  0.640  3.150  0.389
+C(dsg, Treatment("output_audit_benchmark"))[T.survey_interview]      0.435  0.214  0.884  0.021
+C(settg, Treatment("general"))[T.clinical]                           0.931  0.525  1.651  0.806
+C(settg, Treatment("general"))[T.unspecified]                        1.074  0.541  2.132  0.838
+C(settg, Treatment("general"))[T.youth_student]                      1.907  0.945  3.845  0.071
+C(source, Treatment("PMC"))[T.ACL]                                   0.644  0.316  1.312  0.225
+C(source, Treatment("PMC"))[T.OpenAlex]                              0.791  0.389  1.606  0.516
+C(source, Treatment("PMC"))[T.arXiv]                                 0.766  0.424  1.382  0.376
+yr                                                                   1.248  0.989  1.575  0.062
+
+== all empirical studies (check against the post hoc model of all empirical studies): n=636, events=175 ==
+                                                                        OR     lo     hi      p
+C(sysg, Treatment("llm"))[T.non-llm]                                 0.719  0.444  1.166  0.181
+C(dsg, Treatment("output_audit_benchmark"))[T.expert_rating]         2.682  1.207  5.959  0.015
+C(dsg, Treatment("output_audit_benchmark"))[T.log_content_analysis]  0.453  0.196  1.049  0.064
+C(dsg, Treatment("output_audit_benchmark"))[T.other]                 0.241  0.099  0.588  0.002
+C(dsg, Treatment("output_audit_benchmark"))[T.pilot_quasi]           0.180  0.079  0.410  0.000
+C(dsg, Treatment("output_audit_benchmark"))[T.rct]                   0.368  0.131  1.034  0.058
+C(dsg, Treatment("output_audit_benchmark"))[T.simulation_vignette]   3.462  1.395  8.592  0.007
+C(dsg, Treatment("output_audit_benchmark"))[T.survey_interview]      0.224  0.120  0.415  0.000
+C(settg, Treatment("general"))[T.clinical]                           0.613  0.355  1.058  0.079
+C(settg, Treatment("general"))[T.unspecified]                        0.370  0.205  0.668  0.001
+C(settg, Treatment("general"))[T.youth_student]                      1.006  0.542  1.867  0.986
+C(source, Treatment("PMC"))[T.ACL]                                   1.192  0.617  2.304  0.601
+C(source, Treatment("PMC"))[T.OpenAlex]                              1.122  0.593  2.123  0.724
+C(source, Treatment("PMC"))[T.arXiv]                                 1.692  0.983  2.912  0.058
+yr                                                                   1.735  1.372  2.194  0.000
+
+== all empirical studies plus all technical-method papers (design none or unclear put in the other group): n=1083, events=175 ==
+                                                                        OR     lo     hi      p
+C(sysg, Treatment("llm"))[T.non-llm]                                 0.543  0.347  0.850  0.008
+C(dsg, Treatment("output_audit_benchmark"))[T.expert_rating]         3.066  1.522  6.175  0.002
+C(dsg, Treatment("output_audit_benchmark"))[T.log_content_analysis]  0.857  0.381  1.927  0.708
+C(dsg, Treatment("output_audit_benchmark"))[T.other]                 0.080  0.036  0.175  0.000
+C(dsg, Treatment("output_audit_benchmark"))[T.pilot_quasi]           0.305  0.137  0.681  0.004
+C(dsg, Treatment("output_audit_benchmark"))[T.rct]                   0.606  0.218  1.686  0.338
+C(dsg, Treatment("output_audit_benchmark"))[T.simulation_vignette]   2.975  1.443  6.130  0.003
+C(dsg, Treatment("output_audit_benchmark"))[T.survey_interview]      0.420  0.236  0.749  0.003
+C(settg, Treatment("general"))[T.clinical]                           0.576  0.349  0.950  0.031
+C(settg, Treatment("general"))[T.unspecified]                        0.363  0.215  0.612  0.000
+C(settg, Treatment("general"))[T.youth_student]                      1.095  0.613  1.956  0.760
+C(source, Treatment("PMC"))[T.ACL]                                   0.607  0.338  1.091  0.095
+C(source, Treatment("PMC"))[T.OpenAlex]                              0.758  0.417  1.376  0.362
+C(source, Treatment("PMC"))[T.arXiv]                                 1.007  0.614  1.651  0.979
+yr                                                                   1.616  1.311  1.993  0.000

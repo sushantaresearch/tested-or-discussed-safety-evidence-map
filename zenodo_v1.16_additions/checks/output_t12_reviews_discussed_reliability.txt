@@ -1,0 +1,15 @@
+reviews and conceptual papers (primary coding): 195
+
+privacy: primary coder discussed in 75 of 195 (38.5%)
+  DeepSeek V4 Pro  records with a valid code 195 | discussed in 77 (39.5%) | kappa vs primary 0.96
+  Gemini 4 Argon   records with a valid code 195 | discussed in 75 (38.5%) | kappa vs primary 0.91
+  GPT-6.1 Sol      records with a valid code 195 | discussed in 74 (37.9%) | kappa vs primary 0.90
+
+oversight: primary coder discussed in 41 of 195 (21.0%)
+  DeepSeek V4 Pro  records with a valid code 195 | discussed in 42 (21.5%) | kappa vs primary 0.74
+  Gemini 4 Argon   records with a valid code 195 | discussed in 54 (27.7%) | kappa vs primary 0.71
+  GPT-6.1 Sol      records with a valid code 195 | discussed in 43 (22.1%) | kappa vs primary 0.85
+judged from the quoted passages (4 of 6)      other 56: assumed none                       mean 7.9, 95% predictive interval 5 to 10
+judged from the quoted passages (4 of 6)      other 56: beta-binomial from 0 of 10 checked mean 9.9, 95% predictive interval 5 to 19
+counting the audit of 87 chatbots (5 of 6)    other 56: assumed none                       mean 9.7, 95% predictive interval 7 to 11
+counting the audit of 87 chatbots (5 of 6)    other 56: beta-binomial from 0 of 10 checked mean 11.8, 95% predictive interval 7 to 21

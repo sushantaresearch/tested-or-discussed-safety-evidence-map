@@ -1,0 +1,6 @@
+strict, 4 of 6        : (5, 10, 7.857142857142857)
+strict, 5 of 6 (audit): (7, 11, 9.714285714285715)
+relaxed, 10 observations pooled (earlier text, superseded): (5, 19, 9.948051948051942)
+relaxed, 10 pooled, audit (superseded): (7, 21, 11.805194805194803)
+relaxed, 9 observations of the 55-stratum, 4 of 6 : (5, 20, 10.15714285714285)
+relaxed, 9 observations of the 55-stratum, 5 of 6 : (7, 22, 12.014285714285709)
