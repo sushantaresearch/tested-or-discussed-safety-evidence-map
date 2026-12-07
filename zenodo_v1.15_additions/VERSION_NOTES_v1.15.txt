@@ -1,0 +1,10 @@
+Version 1.15 (7 December 2026)
+
+Keeps every file of version 1.14 unchanged (nothing deleted or overwritten) and adds:
+- posthoc_checks_2026-12-07.zip: three post hoc checks made after version 1.14, on the corrected data of corrected_rerun_v2_2026-12-07.zip:
+  the comparison of the paper's three Firth-penalised fits with the firthlogist package (version 0.5.0), the protocol bounds for the
+  combined shares of the PubMed and OpenAlex checks, and the tested and discussed shares of privacy and human oversight by corpus folder.
+- README_posthoc_checks_v1.15.md: what the archive holds and how to rerun it.
+- VERSION_NOTES_v1.15.txt: this note.
+
+No number of version 1.14 changes. No model or internet call is made by these scripts.
