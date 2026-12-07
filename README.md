@@ -24,8 +24,8 @@ The paper reports the results of the second correction (`zenodo_v1.14_additions/
 - **To cite the data:** Paul S. Safety evidence map of AI for mental health: coded dataset, codebook and scripts. Zenodo. 2026. https://doi.org/10.5281/zenodo.23937004 (version 1.16: https://doi.org/10.5281/zenodo.24930264).
 
 ## Not here
-- The full texts and abstracts of the studies are not redistributed. Each record's identifier allows retrieval.
+- The full texts and abstracts of the studies are not redistributed here. Each record's identifier allows retrieval. One file outside this repository holds text of the 836 excluded records: `excluded_input.jsonl` (title and abstract or first-page text, as sent to the model) is one of the 20 files of the OSF registration https://doi.org/10.17605/OSF.IO/5HWT7 (CC0).
 - The coders' Word forms of the 117-record human check are not included (the forms of the 60-item check of the recode are in `followup_D_human_check/`).
 - No API key is stored anywhere in these files.
 
-Licence: CC BY 4.0, as for the Zenodo deposit.
+Licences: code (the scripts) under the MIT licence, see `LICENSE`; data, documentation and all other files under CC BY 4.0, as for the Zenodo deposit.
