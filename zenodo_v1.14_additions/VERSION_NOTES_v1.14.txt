@@ -1,0 +1,15 @@
+Version 1.14 (7 December 2026)
+
+Adds four files; every file of version 1.13 is kept unchanged.
+- corrected_rerun_v2_2026-12-07.zip: the second correction. A search of the titles and coder notes of every empirical study for the
+  word "protocol", with every hit read, found eight more protocols without results (R0444 and R0845, included in the first pass;
+  R0448, R0555 and R0642; and X0149, X0213 and X0563 among the records coded later). All are set to type "other" with no dimensions,
+  for the first pass and for every other coder whose codes enter an estimate. The archive holds the script that builds the corrected
+  files from the as-coded ones, the corrected data and codes, the outputs of every estimation analysis rerun on them, and the protocol
+  search. 165 of 311 empirical studies tested a safety dimension (169 of 318 as coded; 167 of 316 after the first correction in
+  version 1.13). See README_corrected_rerun_v2.md. This archive replaces corrected_rerun_2026-12-07.zip as the basis of the paper's
+  estimates; that archive is kept.
+- README_corrected_rerun_v2.md: the README of the archive, also given outside it.
+- README_followup_checks_v1.14.md: what version 1.14 adds and the rules of the rerun.
+- VERSION_NOTES_v1.14.txt: this file.
+Agreement and validation statistics keep the codes as assigned; estimation analyses use the corrected data.
